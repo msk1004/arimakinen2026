@@ -1,0 +1,41 @@
+[
+  {
+    "id": "jra",
+    "title": "JRA 出馬表・単勝",
+    "url": "https://www.jra.go.jp/JRADB/accessD.html?CNAME=pw01dde0106202605081120261227%2FD3",
+    "updatedJST": "2026-12-27 08:40",
+    "detail": "16頭の馬名・騎手・斤量・枠番、単勝市場モデル"
+  },
+  {
+    "id": "sf",
+    "title": "スポーツナビ 3連複（馬番順）",
+    "url": "https://sports.yahoo.co.jp/keiba/race/odds/sf/2606050811",
+    "updatedJST": "2026-12-27 08:10",
+    "detail": "全560組。人気はこのオッズから再計算した参考順位。同倍率は番号順。"
+  },
+  {
+    "id": "st",
+    "title": "スポーツナビ 3連単（人気順）",
+    "url": "https://sports.yahoo.co.jp/keiba/race/odds/st/2606050811?ninki=1",
+    "updatedJST": "2026-12-27 08:38",
+    "detail": "人気上位400組のみ確認。未取得の2960組はnull相当。推測補完・買い目への採用禁止。"
+  },
+  {
+    "id": "rules",
+    "title": "JRA 馬券の種類",
+    "url": "https://www.jra.go.jp/kouza/beginner/baken/",
+    "detail": "3連複と3連単の的中条件"
+  },
+  {
+    "id": "refund",
+    "title": "JRA 払戻率と払戻計算式",
+    "url": "https://www.jra.go.jp/faq/pop03/1_17.html",
+    "detail": "設定払戻率は3連複75%、3連単72.5%。掲載オッズに控除を二重適用しない。"
+  },
+  {
+    "id": "claude",
+    "title": "Claude Code 公式ドキュメント",
+    "url": "https://code.claude.com/docs/ja/memory",
+    "detail": "CLAUDE.mdの設定"
+  }
+]

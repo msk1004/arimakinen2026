@@ -1,0 +1,112 @@
+[
+  {
+    "label": "6頭",
+    "horses": [
+      1,
+      2,
+      8,
+      11,
+      13,
+      15
+    ],
+    "threeFukuCount": 20,
+    "threeTanCount": 120,
+    "threeFukuOnlyNecessaryYen": 23800,
+    "optimisticMinimumThreeTanYen": 0,
+    "threeTanVerifiedCount": 104
+  },
+  {
+    "label": "7頭（⑩追加）",
+    "horses": [
+      1,
+      2,
+      8,
+      10,
+      11,
+      13,
+      15
+    ],
+    "threeFukuCount": 35,
+    "threeTanCount": 210,
+    "threeFukuOnlyNecessaryYen": 42400,
+    "optimisticMinimumThreeTanYen": 19900,
+    "threeTanVerifiedCount": 190
+  },
+  {
+    "label": "7頭（⑯追加）",
+    "horses": [
+      1,
+      2,
+      8,
+      11,
+      13,
+      15,
+      16
+    ],
+    "threeFukuCount": 35,
+    "threeTanCount": 210,
+    "threeFukuOnlyNecessaryYen": 31900,
+    "optimisticMinimumThreeTanYen": 7700,
+    "threeTanVerifiedCount": 168
+  },
+  {
+    "label": "8頭（④⑯追加）",
+    "horses": [
+      1,
+      2,
+      4,
+      8,
+      11,
+      13,
+      15,
+      16
+    ],
+    "threeFukuCount": 56,
+    "threeTanCount": 336,
+    "threeFukuOnlyNecessaryYen": 34800,
+    "optimisticMinimumThreeTanYen": 11100,
+    "threeTanVerifiedCount": 179
+  },
+  {
+    "label": "指定10頭",
+    "horses": [
+      1,
+      2,
+      4,
+      7,
+      8,
+      10,
+      11,
+      13,
+      15,
+      16
+    ],
+    "threeFukuCount": 120,
+    "threeTanCount": 720,
+    "threeFukuOnlyNecessaryYen": 64900,
+    "optimisticMinimumThreeTanYen": 48800,
+    "threeTanVerifiedCount": 326
+  },
+  {
+    "label": "候補12頭",
+    "horses": [
+      1,
+      2,
+      4,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16
+    ],
+    "threeFukuCount": 220,
+    "threeTanCount": 1320,
+    "threeFukuOnlyNecessaryYen": 75800,
+    "optimisticMinimumThreeTanYen": 71900,
+    "threeTanVerifiedCount": 333
+  }
+]

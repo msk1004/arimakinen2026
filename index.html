@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b3b2a">
+<meta name="robots" content="noindex, nofollow">
+<title>有馬記念2026 馬券戦略 比較シミュレーター</title>
+<meta name="description" content="有馬記念2026の3連複・3連単の買い目構成を比較し、着順別の払戻とオッズ変動時の回収率を検算する個人用の検討サイト。購入機能はありません。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b3b2a'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='%23c9a227' font-family='serif' font-weight='bold'%3E馬%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <p class="kicker">第71回 有馬記念（GⅠ）／中山11R 芝2500m 右／15:40発走</p>
+    <h1>有馬記念2026<br class="sp-br"><span>馬券戦略 比較シミュレーター</span></h1>
+    <p class="lead">3連複・3連単の8つの検討案を、全3,360通りの着順で検算しながら比べます。<strong>購入機能はありません。</strong></p>
+    <div class="chips" id="heroChips"></div>
+  </div>
+</header>
+
+<div class="ctrl" id="ctrl">
+  <div class="wrap ctrl-row">
+    <label class="sel"><span>検討案</span><select id="planSel" aria-label="検討案を選ぶ"></select></label>
+    <label class="sel sel-model"><span>確率モデル</span><select id="modelSel" aria-label="確率モデルを選ぶ"></select></label>
+  </div>
+  <nav class="nav" aria-label="ページ内移動">
+    <div class="wrap nav-row">
+      <a href="#sec-first">概要</a><a href="#sec-compare">比較</a><a href="#sec-coverage">全通り</a><a href="#sec-horses">馬一覧</a>
+      <a href="#sec-detail">買い目明細</a><a href="#sec-sim">着順</a><a href="#sec-stress">オッズ変動</a><a href="#sec-basis">根拠</a><a href="#sec-export">出力</a>
+    </div>
+  </nav>
+</div>
+
+<main class="wrap" id="main">
+  <noscript><p class="alert">このサイトはJavaScriptが必要です。</p></noscript>
+  <p class="alert" id="loadError" hidden></p>
+
+  <section id="sec-first" class="sec">
+    <h2><i>1</i>概要・前日案からの変更</h2>
+    <div id="firstBody"><p class="muted">読み込み中…</p></div>
+  </section>
+
+  <section id="sec-compare" class="sec">
+    <h2><i>2</i>8案の比較</h2>
+    <div id="compareBody"></div>
+  </section>
+
+  <section id="sec-coverage" class="sec">
+    <h2><i>3</i>全通りカバーと組み合わせ漏れ</h2>
+    <div id="coverageBody"></div>
+  </section>
+
+  <section id="sec-horses" class="sec">
+    <h2><i>4</i>馬一覧</h2>
+    <div id="horsesBody"></div>
+  </section>
+
+  <section id="sec-detail" class="sec">
+    <h2><i>5</i>購入明細（全買い目）</h2>
+    <div id="detailBody"></div>
+  </section>
+
+  <section id="sec-sim" class="sec">
+    <h2><i>6</i>着順シミュレーター</h2>
+    <div id="simBody"></div>
+  </section>
+
+  <section id="sec-stress" class="sec">
+    <h2><i>7</i>オッズ変動シミュレーター</h2>
+    <div id="stressBody"></div>
+  </section>
+
+  <section id="sec-basis" class="sec">
+    <h2><i>8</i>利用方法・根拠・検算</h2>
+    <div id="basisBody"></div>
+  </section>
+
+  <section id="sec-export" class="sec">
+    <h2><i>9</i>CSV書き出し・印刷</h2>
+    <div id="exportBody"></div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>個人の検討・研究用です。購入を勧めるものではなく、利益を保証しません。馬券は的中しても購入額を下回ることがあり、全額を失う可能性があります。</p>
+    <p>オッズは2026-12-27朝の固定スナップショットです（リアルタイムではありません）。最終オッズ・馬体重・馬場状態は未反映です。</p>
+    <p><a href="#top">ページの先頭へ戻る</a></p>
+  </div>
+</footer>
+
+<script src="js/core.js"></script>
+<script src="js/verify.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
