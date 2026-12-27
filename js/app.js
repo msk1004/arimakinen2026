@@ -54,7 +54,9 @@
     const O = C.buildOutcomes(C.parseCSV(csv));
     const T = plan.tickets.map((t, i) => Object.assign({ ord: i, tenths0: Math.round(t.odds * 10) }, t));
     T.forEach(t => { t.hit = C.ticketHitIdx(O, t); });
-    return { plan, O, T, tBy: Object.fromEntries(T.map(t => [t.id, t])), B: plan.batches, bBy: Object.fromEntries(plan.batches.map(b => [b.id, b])),
+    const nOf = (a, ty) => a.filter(x => x.type === ty).length;
+    return { n: { t: T.length, f: nOf(T, '3連複'), r: nOf(T, '3連単'), b: plan.batches.length, bf: nOf(plan.batches, '3連複'), br: nOf(plan.batches, '3連単') },
+      excl: plan.excludedHorses || [], plan, O, T, tBy: Object.fromEntries(T.map(t => [t.id, t])), B: plan.batches, bBy: Object.fromEntries(plan.batches.map(b => [b.id, b])),
       horseBy: Object.fromEntries(plan.horses.map(h => [h.no, h])), images };
   }
 
@@ -100,7 +102,8 @@
     const p = D.plan;
     $('#topChips').innerHTML = [
       `<span class="chip y">購入予定案・未購入</span>`,
-      `<span class="chip">3連複・3連単 ${esc(p.oddsAsOf.trio.slice(11, 16))}更新</span>`,
+      ...D.excl.map(n => `<span class="chip y">${C.circled(n)}${esc(D.horseBy[n].name)}は購入0点（除外）</span>`),
+      `<span class="chip">3連複 ${esc(p.oddsAsOf.trio.slice(11, 16))}・3連単 ${esc(p.oddsAsOf.trifecta.slice(11, 16))}更新</span>`,
       `<span class="chip">単勝 ${esc(p.oddsAsOf.win.slice(11, 16))}更新</span>`,
       `<span class="chip">馬場：${esc(p.race.going)}</span>`,
       `<span class="chip" id="chipCheck">検算：実行中…</span>`
@@ -113,9 +116,10 @@
     const row = (nm, m, dn) => `<div class="st ${m.below ? 'bad' : ''}"><span class="nm">${nm}</span><span class="val ${m.below ? 'neg' : 'pos'}">${yen(m.min)}</span><span class="tag ${m.below ? 'bad' : 'ok'}">${m.below ? m.below + '通り未達' : '未達0'}</span>
       <span class="sub">最低回収率 ${pct(m.minPct, 2)}（目標 ${yen(p.minimumTarget)}）／最高 ${yen(m.max)}</span></div>`;
     $('#overviewBody').innerHTML = `
+      ${D.excl.length ? `<div class="msg info"><p><b>${D.excl.map(n => C.circled(n) + esc(D.horseBy[n].name)).join('・')}は購入対象から除外</b>（買い目0点）。出走馬・着順モデルからは除外していません。<b>出走取消ではない</b>ため、着順には入りえます（除外した馬が3着以内に入ると、購入予定の馬券はすべて不的中＝払戻0円）。</p></div>` : ''}
       ${edited ? `<div class="msg"><p>手入力したオッズが${edited}件反映されています（取得時点 ${esc(p.oddsAsOf.trio.slice(11, 16))} の値ではありません）。</p></div>` : ''}
       <div class="card key wide"><p class="lb">購入予定の総額（${p.tickets.length}点・100円単位）</p><p class="bigyen">${yen(p.budget)}</p>
-        <div class="kv"><span>3連複</span><b>${p.stats.Fcount}点／${yen(p.stats.F)}</b><span>3連単</span><b>${p.stats.Tcount}点／${yen(p.stats.T)}</b><span>即PAT入力セット</span><b>${p.batches.length}件（3連複29・3連単27）</b></div>
+        <div class="kv"><span>3連複</span><b>${p.stats.Fcount}点／${yen(p.stats.F)}</b><span>3連単</span><b>${p.stats.Tcount}点／${yen(p.stats.T)}</b><span>即PAT入力セット</span><b>${D.n.b}件（3連複${D.n.bf}・3連単${D.n.br}）</b></div>
         <p class="small muted" style="margin:.3em 0 0">状態：<b>${esc(p.status)}</b>。入力確認は購入完了ではありません。</p></div>
       <div class="cards">
         <div class="card key"><p class="lb">的中時の最低払戻</p><p class="v">${yen(m0.min)}</p><p class="s">回収率 ${pct(m0.minPct, 2)}</p></div>
@@ -187,10 +191,10 @@
     $('#ipatBody').innerHTML = `
       <p>JRA即PATを<b>別のタブで</b>開き、下の内容を<b>手動で</b>入力します。このサイトから購入はできません。チェックは<b>入力確認の記録</b>で、購入完了ではありません（購入後は受付明細と照合してください）。</p>
       <a class="btn" href="https://www.jra.go.jp/dento/soku/" target="_blank" rel="noopener">JRA即PAT（公式）を開く ↗</a>
-      <div class="msg bad" style="margin-top:10px"><p><b>二重入力に注意：</b>「まとめ入力（56セット）」と「個別入力（108点）」は<b>どちらか一方だけ</b>使います。BOX→追加購入の重複は意図的で、合算前を二重に入力しないでください。</p></div>
+      <div class="msg bad" style="margin-top:10px"><p><b>二重入力に注意：</b>「まとめ入力（${D.n.b}セット）」と「個別入力（${D.n.t}点）」は<b>どちらか一方だけ</b>使います。BOX→追加購入の重複は意図的で、合算前を二重に入力しないでください。</p></div>
       <div class="seg" role="group" aria-label="入力方式">
-        <button class="${S.mode === 'batch' ? 'on' : ''}" data-act="mode" data-id="batch" aria-pressed="${S.mode === 'batch'}">まとめ入力<br><small>56セット（推奨）</small></button>
-        <button class="${S.mode === 'ticket' ? 'on' : ''}" data-act="mode" data-id="ticket" aria-pressed="${S.mode === 'ticket'}">個別入力<br><small>108点を1点ずつ</small></button>
+        <button class="${S.mode === 'batch' ? 'on' : ''}" data-act="mode" data-id="batch" aria-pressed="${S.mode === 'batch'}">まとめ入力<br><small>${D.n.b}セット（推奨）</small></button>
+        <button class="${S.mode === 'ticket' ? 'on' : ''}" data-act="mode" data-id="ticket" aria-pressed="${S.mode === 'ticket'}">個別入力<br><small>${D.n.t}点を1点ずつ</small></button>
       </div>
       ${S.mode === 'batch' ? `
         <div class="ipat-bar"><div class="bar-box"><div id="ipatBar"></div>
@@ -201,13 +205,13 @@
         <p class="small muted">手動入力後は、JRAの受付・投票内容の「式別・馬番・1点の金額」を必ず確認してください。入力セット数はタップ数とは異なります。</p>`
       : `
         <div class="ipat-bar"><div class="bar-box"><div id="ipatBar"></div>
-          <div class="row" style="margin:4px 0 0"><a class="btn sm" href="#sec-tickets">全108点へ移動</a><button class="btn sm danger" data-act="resetChecks" style="margin-left:auto">全リセット</button></div></div></div>
-        <div class="msg info"><p>個別入力方式を選択中です。<a href="#sec-tickets">「全108点の明細」</a>の各カードで1点ずつ入力確認します。まとめ入力のセットは使いません。</p></div>`}
+          <div class="row" style="margin:4px 0 0"><a class="btn sm" href="#sec-tickets">全${D.n.t}点へ移動</a><button class="btn sm danger" data-act="resetChecks" style="margin-left:auto">全リセット</button></div></div></div>
+        <div class="msg info"><p>個別入力方式を選択中です。<a href="#sec-tickets">「全${D.n.t}点の明細」</a>の各カードで1点ずつ入力確認します。まとめ入力のセットは使いません。</p></div>`}
       ${Object.keys(S.checks[other === 'batch' ? 'b' : 't']).length ? `<div class="msg"><p>もう一方の方式（${other === 'batch' ? 'まとめ入力' : '個別入力'}）にチェックが残っています。二重入力を避けるため、切り替え時に消去されます。</p></div>` : ''}`;
     updateProgress();
   }
 
-  /* ============ 3. 全108点 ============ */
+  /* ============ 3. 全明細 ============ */
   function ticketList() {
     const f = S.tk; let L = D.T.slice(); const tm = tmetrics();
     if (f.type !== 'all') L = L.filter(t => t.type === f.type);
@@ -232,7 +236,7 @@
     $('#ticketsBody').innerHTML = `
       <div class="msg ${S.mode === 'batch' ? 'info' : ''}"><p>${S.mode === 'batch' ? '<b>照合用の一覧です。</b>まとめ入力を選択中のため、ここを再度1点ずつ入力しないでください。' : '<b>個別入力方式を選択中。</b>1点ずつ入力し、「入力確認」を押してください（購入完了ではありません）。'}目標の${yen(D.plan.minimumTarget)}と比べるのは、各カードの表示払戻ではなく<b>通常決着での総払戻</b>です。</p></div>
       ${S.mode === 'ticket' ? '<div class="ipat-bar"><div class="bar-box"><div id="ipatBar2"></div></div></div>' : ''}
-      <div class="seg">${[['all', 'すべて'], ['3連複', '3連複50'], ['3連単', '3連単58']].map(x => `<button class="${S.tk.type === x[0] ? 'on' : ''}" data-act="tkType" data-id="${x[0]}">${x[1]}</button>`).join('')}</div>
+      <div class="seg">${[['all', 'すべて'], ['3連複', '3連複' + D.n.f], ['3連単', '3連単' + D.n.r]].map(x => `<button class="${S.tk.type === x[0] ? 'on' : ''}" data-act="tkType" data-id="${x[0]}">${x[1]}</button>`).join('')}</div>
       <div class="row"><input type="search" id="tkQ" placeholder="馬名・騎手・馬番（例：8 11）" value="${esc(S.tk.q)}" style="flex:1 1 200px" aria-label="馬名・馬番で絞り込み">
         <select id="tkSort" aria-label="並べ替え">${[['def', '明細順'], ['oddsH', 'オッズ 高い順'], ['oddsL', 'オッズ 低い順'], ['stakeH', '購入額 大きい順'], ['popA', '人気 上位順'], ['popD', '人気 下位順']].map(x => `<option value="${x[0]}" ${S.tk.sort === x[0] ? 'selected' : ''}>${x[1]}</option>`).join('')}</select></div>
       <div id="tkList"></div>
@@ -259,7 +263,7 @@
       <p>1〜3着に別々の馬を選ぶと、購入予定の馬券の的中・払戻・収支・回収率を表示します。選んだ結果は購入確定を意味しません。通常決着のみ（同着・取消・返還は対象外）。</p>
       <div class="simsel">${['a', 'b', 'c'].map((k, i) => `<label>${i + 1}着<select data-act="simPick" data-k="${k}" id="sim_${k}"></select></label>`).join('')}</div>
       <div class="seg" style="margin-top:10px">${[0, 5, 10].map(d => `<button class="${s.down === d ? 'on' : ''}" data-act="simDown" data-id="${d}">${d ? 'オッズ−' + d + '%' : 'オッズ変動なし'}</button>`).join('')}</div>
-      <div class="seg"><button class="${s.basis === 'plan' ? 'on' : ''}" data-act="simBasis" data-id="plan">購入予定の全馬券<br><small>108点・45,000円</small></button>
+      <div class="seg"><button class="${s.basis === 'plan' ? 'on' : ''}" data-act="simBasis" data-id="plan">購入予定の全馬券<br><small>${D.n.t}点・${yen(D.plan.budget)}</small></button>
         <button class="${s.basis === 'checked' ? 'on' : ''}" data-act="simBasis" data-id="checked">入力確認済みのみ<br><small>購入後の確認用</small></button></div>
       <div class="row no-print"><button class="btn sm" data-act="simPreset" data-id="max">最高払戻の決着</button><button class="btn sm" data-act="simPreset" data-id="min">最低払戻の決着</button><button class="btn sm" data-act="simPreset" data-id="pop">人気順 1-2-3</button><button class="btn sm" data-act="simPreset" data-id="miss">不的中の例</button><button class="btn sm" data-act="simPreset" data-id="rand">ランダム</button></div>
       <div id="simResult"></div>
@@ -282,6 +286,7 @@
     const rows = hits.map(t => { const tk = D.tBy[t.id], o10 = C.tenthsAfter(tenthsOf(t.id), s.down);
       return `<div class="hitrow">${typeTag(tk.type)}${hns(tk.numbers, tk.type === '3連単')}<span class="small muted">${yen(t.stake)} × ${(o10 / 10).toFixed(1)}倍</span><span class="r">${yen(C.ticketPayout(t.stake, tenthsOf(t.id), s.down))}</span></div>`; }).join('');
     el.innerHTML = `
+      ${[s.a, s.b, s.c].filter(n => D.excl.includes(n)).map(n => `<div class="msg info"><p>${C.circled(n)}${esc(D.horseBy[n].name)}は購入対象外（買い目0点）で、出走取消ではありません。上位3着に入る決着では、購入予定の馬券はすべて不的中（払戻0円）になります。</p></div>`).join('')}
       ${s.basis === 'checked' ? '<div class="msg info"><p>入力確認済みの明細だけで計算しています（未入力分・未購入の計画額は含みません）。購入済みかどうかは受付明細で確認してください。</p></div>' : ''}
       <div class="card key wide" style="margin-top:10px"><p class="lb">選んだ着順</p><p class="v" style="font-size:1.2rem">${hns([s.a, s.b, s.c], true)}</p>
         <p class="s">${esc(names([s.a, s.b, s.c], true))}</p><p class="s">この決着の推定確率（混合）${pr(w, 3)}</p></div>
@@ -337,7 +342,7 @@
       <div class="row"><label>一括で下げる<select id="bulkSel" style="margin-left:6px">${[1, 2, 3, 5, 10].map(d => `<option value="${d}">−${d}%</option>`).join('')}</select></label>
         <button class="btn sm" data-act="bulkApply">全オッズに反映</button><button class="btn sm danger" data-act="editsReset">手入力をすべて取消</button></div>
       <div class="seg">${[['all', 'すべて'], ['3連複', '3連複'], ['3連単', '3連単']].map(x => `<button class="${S.od.type === x[0] ? 'on' : ''}" data-act="odType" data-id="${x[0]}">${x[1]}</button>`).join('')}</div>
-      <details ${n ? 'open' : ''}><summary>個別に入力する（${S.od.type === 'all' ? 108 : S.od.type === '3連複' ? 50 : 58}点）</summary><div class="in" id="editList"></div></details>
+      <details ${n ? 'open' : ''}><summary>個別に入力する（${S.od.type === 'all' ? D.n.t : S.od.type === '3連複' ? D.n.f : D.n.r}点）</summary><div class="in" id="editList"></div></details>
       <p class="small muted">0.1倍単位で入力。取得時点の値はいつでも確認でき、元データ（plan.json）は書き換えません。変更内容はこの端末のブラウザにだけ保存されます。</p>`;
     renderEditList(); confStatus();
   }
@@ -360,14 +365,14 @@
     const inv = h => { const ts = D.T.filter(t => t.numbers.includes(h.no)); return { n: ts.length, yen: ts.reduce((s, t) => s + t.stake, 0) }; };
     $('#horsesBody').innerHTML = `<p class="small muted">「関与」はその馬が入る買い目の点数と購入額（1点に3頭入るため馬ごとの額は重複し、足し算できません）。写真はWikimedia Commons（自由ライセンス）の過去レースの写真で、今回のゼッケン・勝負服と一致しない場合があります。</p>
       <div class="hgrid">${D.plan.horses.map(h => { const v = inv(h);
-        return `<article class="hcard ${v.n ? '' : 'nobuy'}"><div class="hhead">${hn(h.no, true)}<div><div class="hname">${esc(h.name)}</div><div class="hsub">${esc(h.jockey)}騎手・${FL[h.frame]}枠</div></div></div>
+        return `<article class="hcard ${v.n ? '' : 'nobuy'}">${D.excl.includes(h.no) ? '<p style="margin:0 0 6px"><span class="tag y">購入対象から除外（出走取消ではない）</span></p>' : ''}<div class="hhead">${hn(h.no, true)}<div><div class="hname">${esc(h.name)}</div><div class="hsub">${esc(h.jockey)}騎手・${FL[h.frame]}枠</div></div></div>
           <div class="photos">${img('horse-' + h.no, h.name + 'の写真')}${img('jockey-' + h.no, h.jockey + '騎手の写真')}</div>
           <div class="kv"><span>単勝オッズ／人気</span><b>${h.odds.toFixed(1)}倍／${h.pop}番人気</b><span>ユーザー評価</span><b>${h.rating ? esc(h.rating) : '評価なし'}</b><span>購入予定への関与</span><b>${v.n ? v.n + '点／' + yen(v.yen) : '購入予定なし'}</b></div></article>`; }).join('')}</div>`;
   }
 
   /* ============ 7. 検討材料・検算 ============ */
   function renderNotes() {
-    const p = D.plan, st = p.stats, om = p.omissions;
+    const p = D.plan, st = p.stats, om = p.omissions; let oldHitProb = 0; for (let k = 0; k < D.O.n; k++) if (D.O.csv.oldHit[k]) oldHitProb += D.O.probs.mixed[k];
     const cmp = p.comparison.map((c, i) => { const s = c.stats;
       return `<div class="cmpc ${i === 0 ? 'cur' : ''}"><div class="h">${esc(c.label)}${i === 0 ? ' <span class="tag y">この案</span>' : ''}</div>
         <div class="kv"><span>3連複／3連単</span><b>${s.Fcount}点${yen(s.F)}／${s.Tcount}点${yen(s.T)}</b><span>最低〜最高払戻</span><b>${yen(s.min)}〜${yen(s.max)}</b><span>5%／10%下落の最低</span><b>${yen(s.down5)}／${yen(s.down10)}</b><span>推定的中率（混合）</span><b>${pct(s.hit, 1)}</b><span>期待回収率（混合）</span><b>${pct(s.ev, 2)}</b><span>補完した組</span><b>${s.covered_keys}組</b></div></div>`; }).join('');
@@ -376,8 +381,8 @@
     const mc = p.mc ? Object.keys(p.mc).map(k => `<tr><td>${{ mixed: '混合', market: '市場', independent: '独自' }[k]}</td><td>${nf(p.mc[k].trials)}回</td><td>${pr(p.mc[k].hit, 1)}</td><td>${pct(p.mc[k].expectedReturn * 100, 1)}</td></tr>`).join('') : '';
     const credits = Object.keys(D.images).map(k => D.images[k]).map(m => `<li>${esc(m.subject)}：${esc(m.author)}（<a href="${esc(m.licenseUrl || m.pageUrl)}" target="_blank" rel="noopener">${esc(m.license)}</a>）／<a href="${esc(m.pageUrl)}" target="_blank" rel="noopener">Wikimedia Commons</a></li>`).join('');
     $('#notesBody').innerHTML = `
-      <h3>前の4万円案とのトレードオフ</h3>
-      <div class="msg info"><p>混合モデルで見ると、前の4万円案で的中する確率は49.2%、今回は${pct(st.hit, 1)}です。<b>前案で当たり今回外れる確率は${pct(st.losthit, 1)}、前案で外れ今回当たる確率は${pct(st.newhit, 1)}</b>。その代わり今回は、的中する通常決着すべてで総払戻が${yen(p.minimumTarget)}（150%）以上になるよう配分しています。これは推定値で、確定ではありません。</p></div>
+      <h3>前の案（⑭入り・108点）とのトレードオフ</h3>
+      <div class="msg info"><p>前の案には⑭を含む買い目が${p.validation.previousExcludedTickets}点（${yen(p.validation.previousExcludedStake)}）ありました。今回はそれをすべて外し、同じ45,000円の中で配分し直しています。混合モデルで見ると、前の案（同じ最新オッズで評価）が的中する確率は${pct(oldHitProb * 100, 1)}、今回は${pct(st.hit, 1)}です。<b>前の案で当たり今回外れる確率は${pct(st.losthit, 1)}、前の案で外れ今回当たる確率は${pct(st.newhit, 1)}</b>。今回は、的中する通常決着すべてで総払戻が${yen(p.minimumTarget)}（150%）以上になる配分です。これは推定値で、確定ではありません。</p></div>
       <h3>他の45,000円配分案</h3><div class="cmp">${cmp}</div>
       <p class="small muted">いずれも固定の券種予算（3連複35,000円・3連単10,000円）と必須の組を満たす比較です。期待回収率はいずれも100%未満で、購入額の増加を勧めるものではありません。</p>
       <h3>主な未購入・部分カバーの決着（上位${Math.min(10, om.length)}件／全${om.length}件）</h3>
@@ -412,11 +417,11 @@
   }
   function csvTickets() {
     const tm = tmetrics();
-    download('arima2026_全108点明細.csv', C.toCSV(['券種', 'グループ', '馬番', '馬名', '騎手', 'オッズ', '人気', '購入額円', '単独払戻円', '的中時総払戻(最小)円', '的中時総払戻(最大)円', '入力確認'],
+    download(`arima2026_全${D.n.t}点明細.csv`, C.toCSV(['券種', 'グループ', '馬番', '馬名', '騎手', 'オッズ', '人気', '購入額円', '単独払戻円', '的中時総払戻(最小)円', '的中時総払戻(最大)円', '入力確認'],
       D.T.map(t => [t.type, t.group, t.numbers.join(t.type === '3連単' ? '→' : '-'), t.names.join(t.type === '3連単' ? '→' : ' / '), t.jockeys.join(' / '), (tenthsOf(t.id) / 10).toFixed(1), t.popularity, t.stake, C.ticketPayout(t.stake, tenthsOf(t.id), 0), tm[t.id].min, tm[t.id].max, (S.mode === 'ticket' ? S.checks.t[t.id] : null) ? '確認済み' : ''])));
   }
   function csvBatches() {
-    download('arima2026_即PAT入力セット56件.csv', C.toCSV(['入力順', '券種', '方式', '馬番指定', '1点購入額円', '点数', '小計円', '展開した買い目', '入力確認'],
+    download(`arima2026_即PAT入力セット${D.n.b}件.csv`, C.toCSV(['入力順', '券種', '方式', '馬番指定', '1点購入額円', '点数', '小計円', '展開した買い目', '入力確認'],
       D.B.map(b => [b.id, b.type, b.mode, copyNumbers(b), b.perTicketStake, b.count, b.total, b.expanded.map(e => e.join(b.type === '3連単' ? '→' : '-')).join(' / '), S.mode === 'batch' && S.checks.b[b.id] ? '確認済み' : ''])));
   }
 
@@ -484,6 +489,9 @@
     try { D = await loadAll(); }
     catch (err) { const el = $('#loadError'); el.hidden = false; el.innerHTML = `データを読み込めませんでした（${esc(err.message)}）。ファイルを直接開いた場合は、「起動.bat」を実行するか <code>python -m http.server</code> で配信してから開いてください。`; $('#overviewBody').innerHTML = ''; return; }
     KEY = `arima45:${DATA_VERSION}:${D.plan.planId}:${D.plan.oddsAsOf.trio}:${D.plan.oddsAsOf.win}`;
+    try { Object.keys(localStorage).filter(k => k.startsWith('arima45:') && k !== KEY).forEach(lsDel); } catch (e) { /* 無視 */ }   // 別プラン・別オッズ時刻の保存は引き継がない
+    const th = $('#sec-tickets h2'); if (th) th.innerHTML = `<i>3</i>全${D.n.t}点の明細`;
+    const nl = $('.nav a[href="#sec-tickets"]'); if (nl) nl.textContent = `全${D.n.t}点`;
     restore(); bind();
     renderTop(); renderOverview(); renderIpat(); renderTickets(); renderSim(); renderOdds(); renderHorses(); renderNotes();
     setTimeout(runSelfCheck, 30);

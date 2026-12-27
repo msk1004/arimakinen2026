@@ -22,7 +22,7 @@
     "name": "エコロディノス",
     "jockey": "田口貫太",
     "frame": 2,
-    "odds": 75.8,
+    "odds": 76.7,
     "pop": 13,
     "rating": null
   },
@@ -31,7 +31,7 @@
     "name": "アドマイヤテラ",
     "jockey": "岩田康誠",
     "frame": 2,
-    "odds": 68.7,
+    "odds": 69.7,
     "pop": 12,
     "rating": "B−"
   },
@@ -40,7 +40,7 @@
     "name": "ファミリータイム",
     "jockey": "菅原明良",
     "frame": 3,
-    "odds": 31.2,
+    "odds": 31.8,
     "pop": 10,
     "rating": null
   },
@@ -49,7 +49,7 @@
     "name": "ヴェルテンベルク",
     "jockey": "横山典弘",
     "frame": 3,
-    "odds": 84.0,
+    "odds": 85.1,
     "pop": 16,
     "rating": null
   },
@@ -58,7 +58,7 @@
     "name": "コスモキュランダ",
     "jockey": "丹内祐次",
     "frame": 4,
-    "odds": 48.0,
+    "odds": 48.6,
     "pop": 11,
     "rating": "B−"
   },
@@ -76,8 +76,8 @@
     "name": "スティンガーグラス",
     "jockey": "T.マーカンド",
     "frame": 5,
-    "odds": 77.9,
-    "pop": 14,
+    "odds": 79.2,
+    "pop": 15,
     "rating": null
   },
   {
@@ -103,8 +103,8 @@
     "name": "ヘデントール",
     "jockey": "A.プーシャン",
     "frame": 6,
-    "odds": 78.3,
-    "pop": 15,
+    "odds": 79.0,
+    "pop": 14,
     "rating": null
   },
   {
@@ -112,7 +112,7 @@
     "name": "ロブチェン",
     "jockey": "松山弘平",
     "frame": 7,
-    "odds": 9.3,
+    "odds": 9.4,
     "pop": 6,
     "rating": "A"
   },
@@ -121,7 +121,7 @@
     "name": "ジュウリョクピエロ",
     "jockey": "今村聖奈",
     "frame": 7,
-    "odds": 16.6,
+    "odds": 16.7,
     "pop": 8,
     "rating": null
   },
@@ -130,7 +130,7 @@
     "name": "バステール",
     "jockey": "川田将雅",
     "frame": 8,
-    "odds": 19.4,
+    "odds": 19.5,
     "pop": 9,
     "rating": "B+"
   },
@@ -139,7 +139,7 @@
     "name": "ゴリアット",
     "jockey": "C.スミヨン",
     "frame": 8,
-    "odds": 12.8,
+    "odds": 12.7,
     "pop": 7,
     "rating": "B+"
   }

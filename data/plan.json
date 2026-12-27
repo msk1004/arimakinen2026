@@ -1,23 +1,27 @@
 {
-  "planId": "arima2026-45000-core6-0911",
+  "planId": "arima2026-45000-no14-0942",
   "race": {
     "name": "第71回 有馬記念 GⅠ",
     "date": "2026-12-27",
     "course": "中山 芝2500m 右",
     "number": 11,
     "post": "15:40",
-    "going": "稍重（9:11掲載、発走時点は未確認）"
+    "going": "未確認（購入前にJRA確認）"
   },
   "status": "購入予定案・未購入・直前オッズ再確認必須",
   "oddsAsOf": {
-    "trio": "2026-12-27 09:11 JST",
-    "trifecta": "2026-12-27 09:11 JST",
-    "win": "2026-12-27 09:16 JST",
-    "checked": "2026-12-27 09:24 JST"
+    "trio": "2026-12-27 09:42 JST",
+    "trifecta": "2026-12-27 09:39 JST",
+    "win": "2026-12-27 10:07 JST",
+    "checked": "2026-12-27 10:09 JST"
   },
   "budget": 45000,
   "minimumReturnRatio": 1.5,
   "minimumTarget": 67500,
+  "excludedHorses": [
+    14
+  ],
+  "excludedHorseNote": "⑭ジュウリョクピエロは購入対象から除外。出走馬・着順モデルからは除外しない。",
   "mandatoryTop": [
     1,
     2,
@@ -81,7 +85,7 @@
       "name": "エコロディノス",
       "jockey": "田口貫太",
       "frame": 2,
-      "odds": 75.8,
+      "odds": 76.7,
       "pop": 13,
       "rating": null
     },
@@ -90,7 +94,7 @@
       "name": "アドマイヤテラ",
       "jockey": "岩田康誠",
       "frame": 2,
-      "odds": 68.7,
+      "odds": 69.7,
       "pop": 12,
       "rating": "B−"
     },
@@ -99,7 +103,7 @@
       "name": "ファミリータイム",
       "jockey": "菅原明良",
       "frame": 3,
-      "odds": 31.2,
+      "odds": 31.8,
       "pop": 10,
       "rating": null
     },
@@ -108,7 +112,7 @@
       "name": "ヴェルテンベルク",
       "jockey": "横山典弘",
       "frame": 3,
-      "odds": 84.0,
+      "odds": 85.1,
       "pop": 16,
       "rating": null
     },
@@ -117,7 +121,7 @@
       "name": "コスモキュランダ",
       "jockey": "丹内祐次",
       "frame": 4,
-      "odds": 48.0,
+      "odds": 48.6,
       "pop": 11,
       "rating": "B−"
     },
@@ -135,8 +139,8 @@
       "name": "スティンガーグラス",
       "jockey": "T.マーカンド",
       "frame": 5,
-      "odds": 77.9,
-      "pop": 14,
+      "odds": 79.2,
+      "pop": 15,
       "rating": null
     },
     {
@@ -162,8 +166,8 @@
       "name": "ヘデントール",
       "jockey": "A.プーシャン",
       "frame": 6,
-      "odds": 78.3,
-      "pop": 15,
+      "odds": 79.0,
+      "pop": 14,
       "rating": null
     },
     {
@@ -171,7 +175,7 @@
       "name": "ロブチェン",
       "jockey": "松山弘平",
       "frame": 7,
-      "odds": 9.3,
+      "odds": 9.4,
       "pop": 6,
       "rating": "A"
     },
@@ -180,7 +184,7 @@
       "name": "ジュウリョクピエロ",
       "jockey": "今村聖奈",
       "frame": 7,
-      "odds": 16.6,
+      "odds": 16.7,
       "pop": 8,
       "rating": null
     },
@@ -189,7 +193,7 @@
       "name": "バステール",
       "jockey": "川田将雅",
       "frame": 8,
-      "odds": 19.4,
+      "odds": 19.5,
       "pop": 9,
       "rating": "B+"
     },
@@ -198,29 +202,29 @@
       "name": "ゴリアット",
       "jockey": "C.スミヨン",
       "frame": 8,
-      "odds": 12.8,
+      "odds": 12.7,
       "pop": 7,
       "rating": "B+"
     }
   ],
   "stats": {
-    "Fcount": 50,
-    "Tcount": 58,
+    "Fcount": 47,
+    "Tcount": 54,
     "F": 35000,
     "T": 10000,
-    "hit": 46.366084916205274,
-    "ev": 85.66740253794714,
-    "market": 81.51005637158488,
-    "ind": 90.24402767447296,
-    "mktHit": 43.90655595969293,
-    "indHit": 49.10939890024866,
-    "min": 71280,
-    "max": 920950,
-    "down5": 67500,
-    "down10": 63990,
-    "covered": 322,
-    "newhit": 8.454005744501991,
-    "losthit": 11.256660033099466,
+    "hit": 43.77724127345494,
+    "ev": 88.72552182773757,
+    "market": 82.48239841379798,
+    "ind": 96.20652917488871,
+    "mktHit": 40.76408339205173,
+    "indHit": 47.530029629649896,
+    "min": 71550,
+    "max": 1854600,
+    "down5": 67770,
+    "down10": 64130,
+    "covered": 300,
+    "newhit": 1.5915040088944856,
+    "losthit": 4.314532498657887,
     "horses": [
       1,
       2,
@@ -232,57 +236,56 @@
       11,
       12,
       13,
-      14,
       15,
       16
     ],
     "covered_keys": 6,
-    "expectedProfit": -6449.668857923789,
-    "loss": 53.633915083794726,
-    "conservativeReturn": 68.53392203035772,
-    "conservativeHit": 37.09286793296422,
+    "expectedProfit": -5073.515177518093,
+    "loss": 56.22275872654506,
+    "conservativeReturn": 70.98041746219006,
+    "conservativeHit": 35.02179301876395,
     "badCount": 0,
-    "outsideStake": 5700
+    "outsideStake": 5000
   },
   "mc": {
     "market": {
       "trials": 300000,
-      "hit": 0.43866666666666665,
-      "expectedReturn": 0.8145762807407406
+      "hit": 0.4076633333333333,
+      "expectedReturn": 0.8263474755555557
     },
     "independent": {
       "trials": 300000,
-      "hit": 0.49058666666666667,
-      "expectedReturn": 0.9017606066666667
+      "hit": 0.4740066666666667,
+      "expectedReturn": 0.959744
     },
     "mixed": {
       "trials": 300000,
-      "hit": 0.46447,
-      "expectedReturn": 0.8562931696296296
+      "hit": 0.43861666666666665,
+      "expectedReturn": 0.8839771755555555
     }
   },
   "comparison": [
     {
       "id": "core6w65",
-      "label": "採用候補・6組完全補完",
+      "label": "推奨・バランス",
       "stats": {
-        "Fcount": 50,
-        "Tcount": 58,
+        "Fcount": 47,
+        "Tcount": 54,
         "F": 35000,
         "T": 10000,
-        "hit": 46.366084916205274,
-        "ev": 85.66740253794714,
-        "market": 81.51005637158488,
-        "ind": 90.24402767447296,
-        "mktHit": 43.90655595969293,
-        "indHit": 49.10939890024866,
-        "min": 71280,
-        "max": 920950,
-        "down5": 67500,
-        "down10": 63990,
-        "covered": 322,
-        "newhit": 8.454005744501991,
-        "losthit": 11.256660033099466,
+        "hit": 43.77724127345494,
+        "ev": 88.72552182773757,
+        "market": 82.48239841379798,
+        "ind": 96.20652917488871,
+        "mktHit": 40.76408339205173,
+        "indHit": 47.530029629649896,
+        "min": 71550,
+        "max": 1854600,
+        "down5": 67770,
+        "down10": 64130,
+        "covered": 300,
+        "newhit": 1.5915040088944856,
+        "losthit": 4.314532498657887,
         "horses": [
           1,
           2,
@@ -294,7 +297,6 @@
           11,
           12,
           13,
-          14,
           15,
           16
         ],
@@ -303,25 +305,103 @@
     },
     {
       "id": "core6hit",
-      "label": "6組完全補完・的中率重視",
+      "label": "的中率重視",
       "stats": {
-        "Fcount": 48,
-        "Tcount": 47,
+        "Fcount": 47,
+        "Tcount": 45,
         "F": 35000,
         "T": 10000,
-        "hit": 47.549034828304,
-        "ev": 82.39872927174837,
-        "market": 79.21461192521843,
-        "ind": 85.52984988538167,
-        "mktHit": 45.52091968172521,
-        "indHit": 49.67556391711223,
-        "min": 71280,
-        "max": 184190,
-        "down5": 67500,
-        "down10": 63990,
-        "covered": 299,
-        "newhit": 8.57933527600737,
-        "losthit": 10.19903965250612,
+        "hit": 46.87559573508313,
+        "ev": 79.95464636202419,
+        "market": 75.42270689942887,
+        "ind": 85.62832993947694,
+        "mktHit": 44.11493476751922,
+        "indHit": 50.39348705318787,
+        "min": 71330,
+        "max": 164900,
+        "down5": 67700,
+        "down10": 64130,
+        "covered": 291,
+        "newhit": 5.337254767968023,
+        "losthit": 4.961928796103238,
+        "horses": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          10,
+          11,
+          12,
+          13,
+          15,
+          16
+        ],
+        "covered_keys": 6
+      }
+    },
+    {
+      "id": "core6bal",
+      "label": "的中率寄り",
+      "stats": {
+        "Fcount": 50,
+        "Tcount": 58,
+        "F": 35000,
+        "T": 10000,
+        "hit": 46.52463019093562,
+        "ev": 82.86287325920735,
+        "market": 78.15715010317807,
+        "ind": 88.60883693251996,
+        "mktHit": 43.51304201536797,
+        "indHit": 50.35563033409986,
+        "min": 71550,
+        "max": 258060,
+        "down5": 67770,
+        "down10": 64130,
+        "covered": 322,
+        "newhit": 4.416074702915611,
+        "losthit": 4.391714275198341,
+        "horses": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          10,
+          11,
+          12,
+          13,
+          15,
+          16
+        ],
+        "covered_keys": 6
+      }
+    },
+    {
+      "id": "core6w60",
+      "label": "期待値寄り",
+      "stats": {
+        "Fcount": 44,
+        "Tcount": 55,
+        "F": 35000,
+        "T": 10000,
+        "hit": 42.50884314122761,
+        "ev": 90.85354384389169,
+        "market": 84.10997015164382,
+        "ind": 98.79971923347954,
+        "mktHit": 39.59477321254152,
+        "indHit": 46.059295267155555,
+        "min": 71380,
+        "max": 1854600,
+        "down5": 67770,
+        "down10": 64130,
+        "covered": 283,
+        "newhit": 0.7497963722237722,
+        "losthit": 4.7412229942145085,
         "horses": [
           1,
           2,
@@ -333,7 +413,6 @@
           11,
           12,
           13,
-          14,
           15,
           16
         ],
@@ -342,25 +421,25 @@
     },
     {
       "id": "core6ev",
-      "label": "6組完全補完・期待値重視",
+      "label": "期待値重視",
       "stats": {
-        "Fcount": 41,
-        "Tcount": 50,
+        "Fcount": 37,
+        "Tcount": 47,
         "F": 35000,
         "T": 10000,
-        "hit": 42.08870843835778,
-        "ev": 92.01834233627925,
-        "market": 86.11406527391176,
-        "ind": 97.76643927705018,
-        "mktHit": 39.443947261803714,
-        "indHit": 44.7472535785464,
-        "min": 71230,
-        "max": 1841900,
-        "down5": 67500,
-        "down10": 63990,
-        "covered": 260,
-        "newhit": 8.454005744501991,
-        "losthit": 15.534036510946963,
+        "hit": 40.07699303537001,
+        "ev": 93.8901228676462,
+        "market": 86.43181607572103,
+        "ind": 102.44378820435703,
+        "mktHit": 36.99305533917765,
+        "indHit": 43.45257961046264,
+        "min": 71380,
+        "max": 1854600,
+        "down5": 67770,
+        "down10": 64130,
+        "covered": 233,
+        "newhit": 0.12266727091026192,
+        "losthit": 6.545943998758593,
         "horses": [
           1,
           2,
@@ -371,7 +450,6 @@
           11,
           12,
           13,
-          14,
           15,
           16
         ],
@@ -379,127 +457,71 @@
       }
     },
     {
-      "id": "core4bal",
-      "label": "前回指摘4組だけ完全補完",
+      "id": "core6evmax",
+      "label": "期待値最重視",
       "stats": {
-        "Fcount": 58,
-        "Tcount": 57,
+        "Fcount": 23,
+        "Tcount": 37,
         "F": 35000,
         "T": 10000,
-        "hit": 48.08504189586497,
-        "ev": 86.09892228782235,
-        "market": 83.6288619538731,
-        "ind": 88.31966353009231,
-        "mktHit": 46.34458865622268,
-        "indHit": 49.947174452296366,
-        "min": 71280,
-        "max": 255640,
-        "down5": 67500,
-        "down10": 63990,
-        "covered": 369,
-        "newhit": 5.344033069040425,
-        "losthit": 6.427730377978208,
+        "hit": 35.52065692241786,
+        "ev": 96.69896637776966,
+        "market": 89.38399293212973,
+        "ind": 104.47814586636788,
+        "mktHit": 32.07608784650521,
+        "indHit": 39.302259562127816,
+        "min": 71420,
+        "max": 2488500,
+        "down5": 67770,
+        "down10": 64130,
+        "covered": 139,
+        "newhit": 0.0,
+        "losthit": 10.979612840800485,
         "horses": [
           1,
           2,
-          3,
-          4,
-          5,
           6,
           8,
           10,
           11,
           12,
           13,
-          14,
           15,
           16
         ],
-        "covered_keys": 4
-      }
-    },
-    {
-      "id": "core9bal",
-      "label": "9組完全補完",
-      "stats": {
-        "Fcount": 31,
-        "Tcount": 44,
-        "F": 35000,
-        "T": 10000,
-        "hit": 44.10846679087614,
-        "ev": 75.92339549007175,
-        "market": 71.35400062157957,
-        "ind": 79.2659189915159,
-        "mktHit": 41.301327578472254,
-        "indHit": 46.25221629427979,
-        "min": 71280,
-        "max": 184190,
-        "down5": 67500,
-        "down10": 63990,
-        "covered": 188,
-        "newhit": 12.942598716407016,
-        "losthit": 18.002871130333624,
-        "horses": [
-          1,
-          2,
-          5,
-          6,
-          8,
-          10,
-          11,
-          12,
-          13,
-          14,
-          15,
-          16
-        ],
-        "covered_keys": 9
-      }
-    },
-    {
-      "id": "unconstrained",
-      "label": "上位5頭のみ必須",
-      "stats": {
-        "Fcount": 87,
-        "Tcount": 55,
-        "F": 35000,
-        "T": 10000,
-        "hit": 52.35542111209697,
-        "ev": 96.37750365362986,
-        "market": 96.16054299407772,
-        "ind": 97.10550776715182,
-        "mktHit": 51.72580984668578,
-        "indHit": 53.48922593945225,
-        "min": 71210,
-        "max": 380540,
-        "down5": 67640,
-        "down10": 64080,
-        "covered": 541,
-        "newhit": 5.073293543795318,
-        "losthit": 1.8866116365011079,
-        "horses": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          12,
-          13,
-          14,
-          15,
-          16
-        ],
-        "covered_keys": 0
+        "covered_keys": 6
       }
     }
   ],
   "tickets": [
+    {
+      "id": "F-1-2-6",
+      "type": "3連複",
+      "group": "選別追加 / 3連複",
+      "numbers": [
+        1,
+        2,
+        6
+      ],
+      "names": [
+        "クロワデュノール",
+        "ダノンデサイル",
+        "ヴェルテンベルク"
+      ],
+      "jockeys": [
+        "C.デムーロ",
+        "戸崎圭太",
+        "横山典弘"
+      ],
+      "stake": 200,
+      "odds": 408.3,
+      "popularity": 106,
+      "payout": 81660,
+      "probability": 0.002641884242994865,
+      "expectedReturn": 1.0786813364148033,
+      "totalMin": 81660,
+      "totalMax": 81660
+    },
     {
       "id": "F-1-2-8",
       "type": "3連複",
@@ -520,13 +542,13 @@
         "武豊"
       ],
       "stake": 200,
-      "odds": 28.7,
+      "odds": 28.9,
       "popularity": 6,
-      "payout": 5740,
-      "probability": 0.025439279357189606,
-      "expectedReturn": 0.7301073175513417,
-      "totalMin": 72540,
-      "totalMax": 91780
+      "payout": 5780,
+      "probability": 0.02555620985987849,
+      "expectedReturn": 0.7385744649504883,
+      "totalMin": 72820,
+      "totalMax": 92580
     },
     {
       "id": "F-1-2-10",
@@ -551,8 +573,8 @@
       "odds": 15.1,
       "popularity": 2,
       "payout": 72480,
-      "probability": 0.04017599981587919,
-      "expectedReturn": 0.6066575972197757,
+      "probability": 0.040363529824550985,
+      "expectedReturn": 0.6094893003507199,
       "totalMin": 72480,
       "totalMax": 72480
     },
@@ -575,14 +597,14 @@
         "戸崎圭太",
         "岩田望来"
       ],
-      "stake": 5400,
-      "odds": 13.4,
+      "stake": 5300,
+      "odds": 13.5,
       "popularity": 1,
-      "payout": 72360,
-      "probability": 0.04535694871010381,
-      "expectedReturn": 0.607783112715391,
-      "totalMin": 72360,
-      "totalMax": 72360
+      "payout": 71550,
+      "probability": 0.045569963637022357,
+      "expectedReturn": 0.6151945090998018,
+      "totalMin": 71550,
+      "totalMax": 71550
     },
     {
       "id": "F-1-2-13",
@@ -604,13 +626,13 @@
         "松山弘平"
       ],
       "stake": 3100,
-      "odds": 23.2,
+      "odds": 23.3,
       "popularity": 3,
-      "payout": 71920,
-      "probability": 0.022219371601176298,
-      "expectedReturn": 0.5154894211472901,
-      "totalMin": 71920,
-      "totalMax": 71920
+      "payout": 72230,
+      "probability": 0.022153532319468754,
+      "expectedReturn": 0.516177303043622,
+      "totalMin": 72230,
+      "totalMax": 72230
     },
     {
       "id": "F-1-2-15",
@@ -632,13 +654,13 @@
         "川田将雅"
       ],
       "stake": 2700,
-      "odds": 26.4,
+      "odds": 26.5,
       "popularity": 5,
-      "payout": 71280,
-      "probability": 0.012021036015862047,
-      "expectedReturn": 0.31735535081875804,
-      "totalMin": 71280,
-      "totalMax": 71280
+      "payout": 71550,
+      "probability": 0.012033305915897853,
+      "expectedReturn": 0.31888260677129315,
+      "totalMin": 71550,
+      "totalMax": 71550
     },
     {
       "id": "F-1-2-16",
@@ -660,13 +682,13 @@
         "C.スミヨン"
       ],
       "stake": 1900,
-      "odds": 38.5,
+      "odds": 38.4,
       "popularity": 9,
-      "payout": 73150,
-      "probability": 0.018648215742973772,
-      "expectedReturn": 0.7179563061044902,
-      "totalMin": 73150,
-      "totalMax": 73150
+      "payout": 72960,
+      "probability": 0.018835541597408696,
+      "expectedReturn": 0.723284797340494,
+      "totalMin": 72960,
+      "totalMax": 72960
     },
     {
       "id": "F-1-4-11",
@@ -688,13 +710,13 @@
         "岩田望来"
       ],
       "stake": 200,
-      "odds": 371.4,
-      "popularity": 96,
-      "payout": 74280,
-      "probability": 0.0031218976217387345,
-      "expectedReturn": 1.159472776713766,
-      "totalMin": 74280,
-      "totalMax": 74280
+      "odds": 372.3,
+      "popularity": 97,
+      "payout": 74460,
+      "probability": 0.003105939316251953,
+      "expectedReturn": 1.1563412074406019,
+      "totalMin": 74460,
+      "totalMax": 74460
     },
     {
       "id": "F-1-5-10",
@@ -716,13 +738,13 @@
         "C.ルメール"
       ],
       "stake": 200,
-      "odds": 386.5,
-      "popularity": 98,
-      "payout": 77300,
-      "probability": 0.0033326874510995275,
-      "expectedReturn": 1.2880836998499674,
-      "totalMin": 77300,
-      "totalMax": 77300
+      "odds": 387.4,
+      "popularity": 99,
+      "payout": 77480,
+      "probability": 0.003305473970939026,
+      "expectedReturn": 1.2805406163417785,
+      "totalMin": 77480,
+      "totalMax": 77480
     },
     {
       "id": "F-1-5-11",
@@ -744,13 +766,13 @@
         "岩田望来"
       ],
       "stake": 200,
-      "odds": 359.5,
-      "popularity": 93,
-      "payout": 71900,
-      "probability": 0.003680096311066747,
-      "expectedReturn": 1.3229946238284955,
-      "totalMin": 71900,
-      "totalMax": 71900
+      "odds": 363.4,
+      "popularity": 95,
+      "payout": 72680,
+      "probability": 0.003650129084017563,
+      "expectedReturn": 1.3264569091319824,
+      "totalMin": 72680,
+      "totalMax": 72680
     },
     {
       "id": "F-1-5-16",
@@ -772,13 +794,13 @@
         "C.スミヨン"
       ],
       "stake": 100,
-      "odds": 850.3,
+      "odds": 848.4,
       "popularity": 176,
-      "payout": 85030,
-      "probability": 0.0015170267630583271,
-      "expectedReturn": 1.2899278566284955,
-      "totalMin": 85030,
-      "totalMax": 85030
+      "payout": 84840,
+      "probability": 0.0015126790348568497,
+      "expectedReturn": 1.2833568931725512,
+      "totalMin": 84840,
+      "totalMax": 84840
     },
     {
       "id": "F-1-6-10",
@@ -800,13 +822,13 @@
         "C.ルメール"
       ],
       "stake": 100,
-      "odds": 1008.0,
+      "odds": 1004.2,
       "popularity": 195,
-      "payout": 100800,
-      "probability": 0.0018520096810141157,
-      "expectedReturn": 1.8668257584622288,
-      "totalMin": 100800,
-      "totalMax": 100800
+      "payout": 100420,
+      "probability": 0.001844309571516531,
+      "expectedReturn": 1.8520556717169006,
+      "totalMin": 100420,
+      "totalMax": 100420
     },
     {
       "id": "F-1-6-11",
@@ -827,14 +849,14 @@
         "横山典弘",
         "岩田望来"
       ],
-      "stake": 100,
-      "odds": 1081.0,
+      "stake": 1000,
+      "odds": 1088.9,
       "popularity": 206,
-      "payout": 108100,
-      "probability": 0.0020932241966999496,
-      "expectedReturn": 2.2627753566326456,
-      "totalMin": 108100,
-      "totalMax": 108100
+      "payout": 1088900,
+      "probability": 0.0020845735817785066,
+      "expectedReturn": 2.269892173198616,
+      "totalMin": 1088900,
+      "totalMax": 1088900
     },
     {
       "id": "F-1-6-13",
@@ -856,41 +878,13 @@
         "松山弘平"
       ],
       "stake": 100,
-      "odds": 1932.0,
-      "popularity": 287,
-      "payout": 193200,
-      "probability": 0.0010231858229219038,
-      "expectedReturn": 1.9767950098851181,
-      "totalMin": 193200,
-      "totalMax": 193200
-    },
-    {
-      "id": "F-1-6-14",
-      "type": "3連複",
-      "group": "選別追加 / 3連複",
-      "numbers": [
-        1,
-        6,
-        14
-      ],
-      "names": [
-        "クロワデュノール",
-        "ヴェルテンベルク",
-        "ジュウリョクピエロ"
-      ],
-      "jockeys": [
-        "C.デムーロ",
-        "横山典弘",
-        "今村聖奈"
-      ],
-      "stake": 100,
-      "odds": 3805.4,
-      "popularity": 395,
-      "payout": 380540,
-      "probability": 0.0005188777094233834,
-      "expectedReturn": 1.9745372354397432,
-      "totalMin": 380540,
-      "totalMax": 380540
+      "odds": 1959.8,
+      "popularity": 290,
+      "payout": 195980,
+      "probability": 0.0010111734849169284,
+      "expectedReturn": 1.9816977957401962,
+      "totalMin": 195980,
+      "totalMax": 195980
     },
     {
       "id": "F-1-6-16",
@@ -912,13 +906,13 @@
         "C.スミヨン"
       ],
       "stake": 100,
-      "odds": 1949.1,
-      "popularity": 289,
-      "payout": 194910,
-      "probability": 0.0008591467425137502,
-      "expectedReturn": 1.6745629158335507,
-      "totalMin": 194910,
-      "totalMax": 194910
+      "odds": 1950.7,
+      "popularity": 286,
+      "payout": 195070,
+      "probability": 0.0008601514011859442,
+      "expectedReturn": 1.6778973382934215,
+      "totalMin": 195070,
+      "totalMax": 195070
     },
     {
       "id": "F-1-8-10",
@@ -940,13 +934,13 @@
         "C.ルメール"
       ],
       "stake": 400,
-      "odds": 61.2,
+      "odds": 60.9,
       "popularity": 18,
-      "payout": 24480,
-      "probability": 0.01860191334386805,
-      "expectedReturn": 1.1384370966447248,
-      "totalMin": 72420,
-      "totalMax": 99020
+      "payout": 24360,
+      "probability": 0.018685901935064916,
+      "expectedReturn": 1.1379714278454534,
+      "totalMin": 72480,
+      "totalMax": 98800
     },
     {
       "id": "F-1-8-11",
@@ -967,14 +961,14 @@
         "武豊",
         "岩田望来"
       ],
-      "stake": 400,
-      "odds": 62.3,
+      "stake": 300,
+      "odds": 62.8,
       "popularity": 19,
-      "payout": 24920,
-      "probability": 0.020310568763232343,
-      "expectedReturn": 1.265348433949375,
-      "totalMin": 75100,
-      "totalMax": 94240
+      "payout": 18840,
+      "probability": 0.020402580446085217,
+      "expectedReturn": 1.2812820520141517,
+      "totalMin": 75160,
+      "totalMax": 120640
     },
     {
       "id": "F-1-8-12",
@@ -996,41 +990,41 @@
         "A.プーシャン"
       ],
       "stake": 100,
-      "odds": 1097.9,
-      "popularity": 208,
-      "payout": 109790,
-      "probability": 0.0018153401917869222,
-      "expectedReturn": 1.993061996562862,
-      "totalMin": 109790,
-      "totalMax": 109790
+      "odds": 1099.4,
+      "popularity": 207,
+      "payout": 109940,
+      "probability": 0.0018125029246492939,
+      "expectedReturn": 1.9926657153594336,
+      "totalMin": 109940,
+      "totalMax": 109940
     },
     {
-      "id": "F-1-8-14",
+      "id": "F-1-8-16",
       "type": "3連複",
       "group": "選別追加 / 3連複",
       "numbers": [
         1,
         8,
-        14
+        16
       ],
       "names": [
         "クロワデュノール",
         "メイショウタバル",
-        "ジュウリョクピエロ"
+        "ゴリアット"
       ],
       "jockeys": [
         "C.デムーロ",
         "武豊",
-        "今村聖奈"
+        "C.スミヨン"
       ],
-      "stake": 300,
-      "odds": 313.6,
-      "popularity": 82,
-      "payout": 94080,
-      "probability": 0.004988892667777129,
-      "expectedReturn": 1.5645167406149076,
-      "totalMin": 94080,
-      "totalMax": 94080
+      "stake": 500,
+      "odds": 168.7,
+      "popularity": 50,
+      "payout": 84350,
+      "probability": 0.008480055135176825,
+      "expectedReturn": 1.4305853013043304,
+      "totalMin": 84350,
+      "totalMax": 84350
     },
     {
       "id": "F-1-10-11",
@@ -1055,8 +1049,8 @@
       "odds": 30.1,
       "popularity": 7,
       "payout": 72240,
-      "probability": 0.031898967030528816,
-      "expectedReturn": 0.9601589076189174,
+      "probability": 0.03204566791708316,
+      "expectedReturn": 0.9645746043042032,
       "totalMin": 72240,
       "totalMax": 72240
     },
@@ -1080,41 +1074,13 @@
         "A.プーシャン"
       ],
       "stake": 200,
-      "odds": 373.7,
-      "popularity": 97,
-      "payout": 74740,
-      "probability": 0.0028804454298039517,
-      "expectedReturn": 1.0764224571177368,
-      "totalMin": 74740,
-      "totalMax": 74740
-    },
-    {
-      "id": "F-1-10-14",
-      "type": "3連複",
-      "group": "選別追加 / 3連複",
-      "numbers": [
-        1,
-        10,
-        14
-      ],
-      "names": [
-        "クロワデュノール",
-        "マスカレードボール",
-        "ジュウリョクピエロ"
-      ],
-      "jockeys": [
-        "C.デムーロ",
-        "C.ルメール",
-        "今村聖奈"
-      ],
-      "stake": 400,
-      "odds": 186.1,
-      "popularity": 55,
-      "payout": 74440,
-      "probability": 0.007878120770693886,
-      "expectedReturn": 1.4661182754261322,
-      "totalMin": 74440,
-      "totalMax": 74440
+      "odds": 368.5,
+      "popularity": 96,
+      "payout": 73700,
+      "probability": 0.002876141739450062,
+      "expectedReturn": 1.0598582309873479,
+      "totalMin": 73700,
+      "totalMax": 73700
     },
     {
       "id": "F-1-11-12",
@@ -1136,13 +1102,13 @@
         "A.プーシャン"
       ],
       "stake": 200,
-      "odds": 447.8,
-      "popularity": 113,
-      "payout": 89560,
-      "probability": 0.0032607271945032656,
-      "expectedReturn": 1.4601536376985624,
-      "totalMin": 89560,
-      "totalMax": 89560
+      "odds": 445.2,
+      "popularity": 112,
+      "payout": 89040,
+      "probability": 0.0032559376497393257,
+      "expectedReturn": 1.4495434416639477,
+      "totalMin": 89040,
+      "totalMax": 89040
     },
     {
       "id": "F-1-11-13",
@@ -1164,41 +1130,13 @@
         "松山弘平"
       ],
       "stake": 1500,
-      "odds": 50.0,
+      "odds": 50.1,
       "popularity": 12,
-      "payout": 75000,
-      "probability": 0.01763769797381629,
-      "expectedReturn": 0.8818848986908145,
-      "totalMin": 75000,
-      "totalMax": 75000
-    },
-    {
-      "id": "F-1-11-14",
-      "type": "3連複",
-      "group": "選別追加 / 3連複",
-      "numbers": [
-        1,
-        11,
-        14
-      ],
-      "names": [
-        "クロワデュノール",
-        "レガレイラ",
-        "ジュウリョクピエロ"
-      ],
-      "jockeys": [
-        "C.デムーロ",
-        "岩田望来",
-        "今村聖奈"
-      ],
-      "stake": 500,
-      "odds": 158.8,
-      "popularity": 48,
-      "payout": 79400,
-      "probability": 0.008893537183104386,
-      "expectedReturn": 1.4122937046769763,
-      "totalMin": 79400,
-      "totalMax": 79400
+      "payout": 75150,
+      "probability": 0.017584171583731132,
+      "expectedReturn": 0.8809669963449298,
+      "totalMin": 75150,
+      "totalMax": 75150
     },
     {
       "id": "F-1-11-15",
@@ -1223,8 +1161,8 @@
       "odds": 74.2,
       "popularity": 24,
       "payout": 74200,
-      "probability": 0.009475960407647711,
-      "expectedReturn": 0.7031162622474603,
+      "probability": 0.009484937981452196,
+      "expectedReturn": 0.7037823982237529,
       "totalMin": 74200,
       "totalMax": 74200
     },
@@ -1248,41 +1186,13 @@
         "松山弘平"
       ],
       "stake": 100,
-      "odds": 748.4,
-      "popularity": 157,
-      "payout": 74840,
-      "probability": 0.001591179282817927,
-      "expectedReturn": 1.1908385752609365,
-      "totalMin": 74840,
-      "totalMax": 74840
-    },
-    {
-      "id": "F-1-12-14",
-      "type": "3連複",
-      "group": "選別追加 / 3連複",
-      "numbers": [
-        1,
-        12,
-        14
-      ],
-      "names": [
-        "クロワデュノール",
-        "ヘデントール",
-        "ジュウリョクピエロ"
-      ],
-      "jockeys": [
-        "C.デムーロ",
-        "A.プーシャン",
-        "今村聖奈"
-      ],
-      "stake": 100,
-      "odds": 2028.0,
-      "popularity": 297,
-      "payout": 202800,
-      "probability": 0.0008087089995689346,
-      "expectedReturn": 1.6400618511257994,
-      "totalMin": 202800,
-      "totalMax": 202800
+      "odds": 740.4,
+      "popularity": 156,
+      "payout": 74040,
+      "probability": 0.0015767066245862419,
+      "expectedReturn": 1.1673935848436536,
+      "totalMin": 74040,
+      "totalMax": 74040
     },
     {
       "id": "F-2-6-10",
@@ -1304,13 +1214,13 @@
         "C.ルメール"
       ],
       "stake": 100,
-      "odds": 843.5,
-      "popularity": 173,
-      "payout": 84350,
-      "probability": 0.0016325795406597755,
-      "expectedReturn": 1.3770808425465209,
-      "totalMin": 84350,
-      "totalMax": 84350
+      "odds": 846.0,
+      "popularity": 174,
+      "payout": 84600,
+      "probability": 0.001625708489472768,
+      "expectedReturn": 1.375349382093962,
+      "totalMin": 84600,
+      "totalMax": 84600
     },
     {
       "id": "F-2-6-11",
@@ -1332,13 +1242,13 @@
         "岩田望来"
       ],
       "stake": 100,
-      "odds": 779.9,
+      "odds": 788.5,
       "popularity": 160,
-      "payout": 77990,
-      "probability": 0.001884244859505221,
-      "expectedReturn": 1.4695225659281221,
-      "totalMin": 77990,
-      "totalMax": 77990
+      "payout": 78850,
+      "probability": 0.0018763852585821751,
+      "expectedReturn": 1.479529776392045,
+      "totalMin": 78850,
+      "totalMax": 78850
     },
     {
       "id": "F-2-6-16",
@@ -1360,13 +1270,13 @@
         "C.スミヨン"
       ],
       "stake": 100,
-      "odds": 2150.9,
-      "popularity": 309,
-      "payout": 215090,
-      "probability": 0.0007709455374384059,
-      "expectedReturn": 1.6582267564762674,
-      "totalMin": 215090,
-      "totalMax": 215090
+      "odds": 2170.7,
+      "popularity": 310,
+      "payout": 217070,
+      "probability": 0.0007718177654045397,
+      "expectedReturn": 1.6753848233636344,
+      "totalMin": 217070,
+      "totalMax": 217070
     },
     {
       "id": "F-2-8-10",
@@ -1388,13 +1298,13 @@
         "C.ルメール"
       ],
       "stake": 100,
-      "odds": 53.6,
+      "odds": 53.3,
       "popularity": 15,
-      "payout": 5360,
-      "probability": 0.015459021717272177,
-      "expectedReturn": 0.8286035640457886,
-      "totalMin": 72320,
-      "totalMax": 95090
+      "payout": 5330,
+      "probability": 0.01552767650930406,
+      "expectedReturn": 0.8276251579459064,
+      "totalMin": 72330,
+      "totalMax": 95570
     },
     {
       "id": "F-2-8-11",
@@ -1416,13 +1326,13 @@
         "岩田望来"
       ],
       "stake": 100,
-      "odds": 49.6,
+      "odds": 49.9,
       "popularity": 11,
-      "payout": 4960,
-      "probability": 0.017222378609867965,
-      "expectedReturn": 0.8542299790494511,
-      "totalMin": 77120,
-      "totalMax": 95710
+      "payout": 4990,
+      "probability": 0.017299326024688963,
+      "expectedReturn": 0.8632363686319792,
+      "totalMin": 77990,
+      "totalMax": 96460
     },
     {
       "id": "F-2-8-12",
@@ -1444,13 +1354,13 @@
         "A.プーシャン"
       ],
       "stake": 100,
-      "odds": 949.7,
+      "odds": 952.9,
       "popularity": 190,
-      "payout": 94970,
-      "probability": 0.0015563239714167796,
-      "expectedReturn": 1.4780408756545156,
-      "totalMin": 94970,
-      "totalMax": 94970
+      "payout": 95290,
+      "probability": 0.0015537952280169696,
+      "expectedReturn": 1.4806114727773703,
+      "totalMin": 95290,
+      "totalMax": 95290
     },
     {
       "id": "F-2-10-11",
@@ -1475,8 +1385,8 @@
       "odds": 23.6,
       "popularity": 4,
       "payout": 73160,
-      "probability": 0.027874044235517103,
-      "expectedReturn": 0.6578274439582036,
+      "probability": 0.028000838746054503,
+      "expectedReturn": 0.6608197944068863,
       "totalMin": 73160,
       "totalMax": 73160
     },
@@ -1500,13 +1410,13 @@
         "A.プーシャン"
       ],
       "stake": 200,
-      "odds": 360.4,
-      "popularity": 95,
-      "payout": 72080,
-      "probability": 0.002944651983272821,
-      "expectedReturn": 1.0612525747715247,
-      "totalMin": 72080,
-      "totalMax": 72080
+      "odds": 361.7,
+      "popularity": 93,
+      "payout": 72340,
+      "probability": 0.0029402154330756096,
+      "expectedReturn": 1.063475922143448,
+      "totalMin": 72340,
+      "totalMax": 72340
     },
     {
       "id": "F-2-11-15",
@@ -1528,13 +1438,41 @@
         "川田将雅"
       ],
       "stake": 1400,
-      "odds": 52.0,
+      "odds": 52.1,
       "popularity": 14,
-      "payout": 72800,
-      "probability": 0.00858193296205369,
-      "expectedReturn": 0.4462605140267919,
-      "totalMin": 72800,
-      "totalMax": 72800
+      "payout": 72940,
+      "probability": 0.00858973817055894,
+      "expectedReturn": 0.44752535868612076,
+      "totalMin": 72940,
+      "totalMax": 72940
+    },
+    {
+      "id": "F-5-8-11",
+      "type": "3連複",
+      "group": "選別追加 / 3連複",
+      "numbers": [
+        5,
+        8,
+        11
+      ],
+      "names": [
+        "ファミリータイム",
+        "メイショウタバル",
+        "レガレイラ"
+      ],
+      "jockeys": [
+        "菅原明良",
+        "武豊",
+        "岩田望来"
+      ],
+      "stake": 100,
+      "odds": 741.3,
+      "popularity": 157,
+      "payout": 74130,
+      "probability": 0.0014196095323237344,
+      "expectedReturn": 1.0523565463115843,
+      "totalMin": 74130,
+      "totalMax": 74130
     },
     {
       "id": "F-6-8-11",
@@ -1556,13 +1494,13 @@
         "岩田望来"
       ],
       "stake": 100,
-      "odds": 2442.8,
-      "popularity": 329,
-      "payout": 244280,
-      "probability": 0.0007942298752452593,
-      "expectedReturn": 1.9401447392491196,
-      "totalMin": 244280,
-      "totalMax": 244280
+      "odds": 2488.5,
+      "popularity": 332,
+      "payout": 248850,
+      "probability": 0.0007907723458559308,
+      "expectedReturn": 1.967836982662484,
+      "totalMin": 248850,
+      "totalMax": 248850
     },
     {
       "id": "F-6-10-11",
@@ -1584,13 +1522,41 @@
         "岩田望来"
       ],
       "stake": 100,
-      "odds": 1658.9,
-      "popularity": 260,
-      "payout": 165890,
-      "probability": 0.0012873996240578209,
-      "expectedReturn": 2.135667236349519,
-      "totalMin": 165890,
-      "totalMax": 165890
+      "odds": 1649.0,
+      "popularity": 258,
+      "payout": 164900,
+      "probability": 0.0012818913197307018,
+      "expectedReturn": 2.1138387862359274,
+      "totalMin": 164900,
+      "totalMax": 164900
+    },
+    {
+      "id": "F-6-10-13",
+      "type": "3連複",
+      "group": "選別追加 / 3連複",
+      "numbers": [
+        6,
+        10,
+        13
+      ],
+      "names": [
+        "ヴェルテンベルク",
+        "マスカレードボール",
+        "ロブチェン"
+      ],
+      "jockeys": [
+        "横山典弘",
+        "C.ルメール",
+        "松山弘平"
+      ],
+      "stake": 100,
+      "odds": 2789.1,
+      "popularity": 350,
+      "payout": 278910,
+      "probability": 0.0006197727736433776,
+      "expectedReturn": 1.7286082429687446,
+      "totalMin": 278910,
+      "totalMax": 278910
     },
     {
       "id": "F-6-11-13",
@@ -1612,13 +1578,41 @@
         "松山弘平"
       ],
       "stake": 100,
-      "odds": 2556.4,
+      "odds": 2580.6,
       "popularity": 337,
-      "payout": 255640,
-      "probability": 0.0007118626341680639,
-      "expectedReturn": 1.8198056379872387,
-      "totalMin": 255640,
-      "totalMax": 255640
+      "payout": 258060,
+      "probability": 0.0007034315375142508,
+      "expectedReturn": 1.8152754257092756,
+      "totalMin": 258060,
+      "totalMax": 258060
+    },
+    {
+      "id": "F-6-11-16",
+      "type": "3連複",
+      "group": "選別追加 / 3連複",
+      "numbers": [
+        6,
+        11,
+        16
+      ],
+      "names": [
+        "ヴェルテンベルク",
+        "レガレイラ",
+        "ゴリアット"
+      ],
+      "jockeys": [
+        "横山典弘",
+        "岩田望来",
+        "C.スミヨン"
+      ],
+      "stake": 100,
+      "odds": 2818.7,
+      "popularity": 353,
+      "payout": 281870,
+      "probability": 0.0006068999354592416,
+      "expectedReturn": 1.7106688480789642,
+      "totalMin": 281870,
+      "totalMax": 281870
     },
     {
       "id": "F-8-10-11",
@@ -1640,13 +1634,13 @@
         "岩田望来"
       ],
       "stake": 200,
-      "odds": 97.9,
+      "odds": 98.2,
       "popularity": 29,
-      "payout": 19580,
-      "probability": 0.012334098463363823,
-      "expectedReturn": 1.2075082395633183,
-      "totalMin": 74280,
-      "totalMax": 100080
+      "payout": 19640,
+      "probability": 0.012388078655940885,
+      "expectedReturn": 1.2165093240133948,
+      "totalMin": 74590,
+      "totalMax": 100240
     },
     {
       "id": "F-8-10-12",
@@ -1668,41 +1662,13 @@
         "A.プーシャン"
       ],
       "stake": 100,
-      "odds": 1689.8,
-      "popularity": 263,
-      "payout": 168980,
-      "probability": 0.0011059650126515848,
-      "expectedReturn": 1.868859678378648,
-      "totalMin": 168980,
-      "totalMax": 168980
-    },
-    {
-      "id": "F-8-10-14",
-      "type": "3連複",
-      "group": "選別追加 / 3連複",
-      "numbers": [
-        8,
-        10,
-        14
-      ],
-      "names": [
-        "メイショウタバル",
-        "マスカレードボール",
-        "ジュウリョクピエロ"
-      ],
-      "jockeys": [
-        "武豊",
-        "C.ルメール",
-        "今村聖奈"
-      ],
-      "stake": 200,
-      "odds": 430.2,
-      "popularity": 110,
-      "payout": 86040,
-      "probability": 0.003035555841062975,
-      "expectedReturn": 1.3058961228252917,
-      "totalMin": 86040,
-      "totalMax": 86040
+      "odds": 1682.3,
+      "popularity": 261,
+      "payout": 168230,
+      "probability": 0.0011040736003013188,
+      "expectedReturn": 1.8573830177869086,
+      "totalMin": 168230,
+      "totalMax": 168230
     },
     {
       "id": "F-8-10-16",
@@ -1724,13 +1690,13 @@
         "C.スミヨン"
       ],
       "stake": 300,
-      "odds": 270.3,
-      "popularity": 73,
-      "payout": 81090,
-      "probability": 0.0051010035802278135,
-      "expectedReturn": 1.378801267735578,
-      "totalMin": 81090,
-      "totalMax": 81090
+      "odds": 266.8,
+      "popularity": 72,
+      "payout": 80040,
+      "probability": 0.00515061310554655,
+      "expectedReturn": 1.3741835765598196,
+      "totalMin": 80040,
+      "totalMax": 80040
     },
     {
       "id": "F-8-11-12",
@@ -1751,42 +1717,14 @@
         "岩田望来",
         "A.プーシャン"
       ],
-      "stake": 500,
-      "odds": 1841.9,
+      "stake": 1000,
+      "odds": 1854.6,
       "popularity": 279,
-      "payout": 920950,
-      "probability": 0.0012346287959033725,
-      "expectedReturn": 2.2740627791744217,
-      "totalMin": 920950,
-      "totalMax": 920950
-    },
-    {
-      "id": "F-8-11-14",
-      "type": "3連複",
-      "group": "選別追加 / 3連複",
-      "numbers": [
-        8,
-        11,
-        14
-      ],
-      "names": [
-        "メイショウタバル",
-        "レガレイラ",
-        "ジュウリョクピエロ"
-      ],
-      "jockeys": [
-        "武豊",
-        "岩田望来",
-        "今村聖奈"
-      ],
-      "stake": 200,
-      "odds": 391.7,
-      "popularity": 100,
-      "payout": 78340,
-      "probability": 0.003380717265628731,
-      "expectedReturn": 1.324226952946774,
-      "totalMin": 78340,
-      "totalMax": 78340
+      "payout": 1854600,
+      "probability": 0.0012325428392745887,
+      "expectedReturn": 2.285873949718652,
+      "totalMin": 1854600,
+      "totalMax": 1854600
     },
     {
       "id": "F-8-11-16",
@@ -1808,13 +1746,41 @@
         "C.スミヨン"
       ],
       "stake": 300,
-      "odds": 278.5,
+      "odds": 278.8,
       "popularity": 75,
-      "payout": 83550,
-      "probability": 0.0056437185357173575,
-      "expectedReturn": 1.5717756121972841,
-      "totalMin": 83550,
-      "totalMax": 83550
+      "payout": 83640,
+      "probability": 0.005698735878460417,
+      "expectedReturn": 1.5888075629147644,
+      "totalMin": 83640,
+      "totalMax": 83640
+    },
+    {
+      "id": "F-8-12-13",
+      "type": "3連複",
+      "group": "選別追加 / 3連複",
+      "numbers": [
+        8,
+        12,
+        13
+      ],
+      "names": [
+        "メイショウタバル",
+        "ヘデントール",
+        "ロブチェン"
+      ],
+      "jockeys": [
+        "武豊",
+        "A.プーシャン",
+        "松山弘平"
+      ],
+      "stake": 100,
+      "odds": 2761.2,
+      "popularity": 348,
+      "payout": 276120,
+      "probability": 0.0006062303603750201,
+      "expectedReturn": 1.6739232710675054,
+      "totalMin": 276120,
+      "totalMax": 276120
     },
     {
       "id": "F-8-13-16",
@@ -1836,69 +1802,13 @@
         "C.スミヨン"
       ],
       "stake": 200,
-      "odds": 404.9,
-      "popularity": 105,
-      "payout": 80980,
-      "probability": 0.0028208071024912315,
-      "expectedReturn": 1.1421447957986997,
-      "totalMin": 80980,
-      "totalMax": 80980
-    },
-    {
-      "id": "F-8-14-16",
-      "type": "3連複",
-      "group": "選別追加 / 3連複",
-      "numbers": [
-        8,
-        14,
-        16
-      ],
-      "names": [
-        "メイショウタバル",
-        "ジュウリョクピエロ",
-        "ゴリアット"
-      ],
-      "jockeys": [
-        "武豊",
-        "今村聖奈",
-        "C.スミヨン"
-      ],
-      "stake": 100,
-      "odds": 828.4,
-      "popularity": 169,
-      "payout": 82840,
-      "probability": 0.001393954090183969,
-      "expectedReturn": 1.1547515683084,
-      "totalMin": 82840,
-      "totalMax": 82840
-    },
-    {
-      "id": "F-10-11-14",
-      "type": "3連複",
-      "group": "選別追加 / 3連複",
-      "numbers": [
-        10,
-        11,
-        14
-      ],
-      "names": [
-        "マスカレードボール",
-        "レガレイラ",
-        "ジュウリョクピエロ"
-      ],
-      "jockeys": [
-        "C.ルメール",
-        "岩田望来",
-        "今村聖奈"
-      ],
-      "stake": 400,
-      "odds": 215.5,
-      "popularity": 62,
-      "payout": 86200,
-      "probability": 0.00546641023394693,
-      "expectedReturn": 1.1780114054155635,
-      "totalMin": 86200,
-      "totalMax": 86200
+      "odds": 402.1,
+      "popularity": 103,
+      "payout": 80420,
+      "probability": 0.0028265950619175704,
+      "expectedReturn": 1.136573874397055,
+      "totalMin": 80420,
+      "totalMax": 80420
     },
     {
       "id": "T-1-2-8",
@@ -1920,13 +1830,13 @@
         "武豊"
       ],
       "stake": 500,
-      "odds": 134.2,
+      "odds": 135.3,
       "popularity": 21,
-      "payout": 67100,
-      "probability": 0.00483813445330542,
-      "expectedReturn": 0.6492776436335873,
-      "totalMin": 72840,
-      "totalMax": 72840
+      "payout": 67650,
+      "probability": 0.004861427528682092,
+      "expectedReturn": 0.6577511446306871,
+      "totalMin": 73430,
+      "totalMax": 73430
     },
     {
       "id": "T-1-8-2",
@@ -1948,13 +1858,13 @@
         "戸崎圭太"
       ],
       "stake": 400,
-      "odds": 167.0,
+      "odds": 167.6,
       "popularity": 32,
-      "payout": 66800,
-      "probability": 0.004318109567313042,
-      "expectedReturn": 0.721124297741278,
-      "totalMin": 72540,
-      "totalMax": 72540
+      "payout": 67040,
+      "probability": 0.004337997698353883,
+      "expectedReturn": 0.7270484142441108,
+      "totalMin": 72820,
+      "totalMax": 72820
     },
     {
       "id": "T-1-8-10",
@@ -1976,13 +1886,13 @@
         "C.ルメール"
       ],
       "stake": 200,
-      "odds": 303.1,
+      "odds": 302.9,
       "popularity": 83,
-      "payout": 60620,
-      "probability": 0.0033313458828208384,
-      "expectedReturn": 1.009730937082996,
-      "totalMin": 85100,
-      "totalMax": 85100
+      "payout": 60580,
+      "probability": 0.0033467248270214345,
+      "expectedReturn": 1.0137229501047924,
+      "totalMin": 84940,
+      "totalMax": 84940
     },
     {
       "id": "T-1-8-11",
@@ -2004,41 +1914,13 @@
         "岩田望来"
       ],
       "stake": 200,
-      "odds": 319.4,
-      "popularity": 92,
-      "payout": 63880,
-      "probability": 0.0035851145860786118,
-      "expectedReturn": 1.1450855987935085,
-      "totalMin": 88800,
-      "totalMax": 88800
-    },
-    {
-      "id": "T-1-8-16",
-      "type": "3連単",
-      "group": "選別追加 / 3連単",
-      "numbers": [
-        1,
-        8,
-        16
-      ],
-      "names": [
-        "クロワデュノール",
-        "メイショウタバル",
-        "ゴリアット"
-      ],
-      "jockeys": [
-        "C.デムーロ",
-        "武豊",
-        "C.スミヨン"
-      ],
-      "stake": 100,
-      "odds": 713.3,
-      "popularity": 215,
-      "payout": 71330,
-      "probability": 0.0016226561783860176,
-      "expectedReturn": 1.1574406520427463,
-      "totalMin": 71330,
-      "totalMax": 71330
+      "odds": 320.2,
+      "popularity": 95,
+      "payout": 64040,
+      "probability": 0.0036016354466696264,
+      "expectedReturn": 1.1532436700236144,
+      "totalMin": 82880,
+      "totalMax": 82880
     },
     {
       "id": "T-1-10-8",
@@ -2060,13 +1942,13 @@
         "武豊"
       ],
       "stake": 200,
-      "odds": 285.3,
+      "odds": 284.5,
       "popularity": 77,
-      "payout": 57060,
-      "probability": 0.0035163594498821924,
-      "expectedReturn": 1.0032173510513895,
-      "totalMin": 81540,
-      "totalMax": 81540
+      "payout": 56900,
+      "probability": 0.0035329331125773175,
+      "expectedReturn": 1.005119470528247,
+      "totalMin": 81260,
+      "totalMax": 81260
     },
     {
       "id": "T-1-11-8",
@@ -2088,41 +1970,13 @@
         "武豊"
       ],
       "stake": 200,
-      "odds": 279.7,
+      "odds": 281.6,
       "popularity": 75,
-      "payout": 55940,
-      "probability": 0.003845812959829117,
-      "expectedReturn": 1.075673884864204,
-      "totalMin": 80860,
-      "totalMax": 80860
-    },
-    {
-      "id": "T-1-16-8",
-      "type": "3連単",
-      "group": "選別追加 / 3連単",
-      "numbers": [
-        1,
-        16,
-        8
-      ],
-      "names": [
-        "クロワデュノール",
-        "ゴリアット",
-        "メイショウタバル"
-      ],
-      "jockeys": [
-        "C.デムーロ",
-        "C.スミヨン",
-        "武豊"
-      ],
-      "stake": 100,
-      "odds": 800.4,
-      "popularity": 245,
-      "payout": 80040,
-      "probability": 0.0015677871569717123,
-      "expectedReturn": 1.2548568404401585,
-      "totalMin": 80040,
-      "totalMax": 80040
+      "payout": 56320,
+      "probability": 0.003864016553271268,
+      "expectedReturn": 1.088107061401189,
+      "totalMin": 75160,
+      "totalMax": 75160
     },
     {
       "id": "T-2-1-8",
@@ -2144,13 +1998,13 @@
         "武豊"
       ],
       "stake": 500,
-      "odds": 141.8,
+      "odds": 143.0,
       "popularity": 24,
-      "payout": 70900,
-      "probability": 0.004699369371476067,
-      "expectedReturn": 0.6663705768753063,
-      "totalMin": 76640,
-      "totalMax": 76640
+      "payout": 71500,
+      "probability": 0.004721780815188783,
+      "expectedReturn": 0.675214656571996,
+      "totalMin": 77280,
+      "totalMax": 77280
     },
     {
       "id": "T-2-8-1",
@@ -2172,13 +2026,13 @@
         "C.デムーロ"
       ],
       "stake": 400,
-      "odds": 215.1,
-      "popularity": 51,
-      "payout": 86040,
-      "probability": 0.004052005658013946,
-      "expectedReturn": 0.8715864170387998,
-      "totalMin": 91780,
-      "totalMax": 91780
+      "odds": 217.0,
+      "popularity": 52,
+      "payout": 86800,
+      "probability": 0.004070227051513159,
+      "expectedReturn": 0.8832392701783556,
+      "totalMin": 92580,
+      "totalMax": 92580
     },
     {
       "id": "T-2-8-10",
@@ -2200,13 +2054,13 @@
         "C.ルメール"
       ],
       "stake": 300,
-      "odds": 299.1,
-      "popularity": 81,
-      "payout": 89730,
-      "probability": 0.002688054542111679,
-      "expectedReturn": 0.8039971135456032,
-      "totalMin": 95090,
-      "totalMax": 95090
+      "odds": 300.8,
+      "popularity": 82,
+      "payout": 90240,
+      "probability": 0.002700141991126842,
+      "expectedReturn": 0.8122027109309541,
+      "totalMin": 95570,
+      "totalMax": 95570
     },
     {
       "id": "T-2-8-11",
@@ -2228,13 +2082,13 @@
         "岩田望来"
       ],
       "stake": 300,
-      "odds": 279.3,
-      "popularity": 74,
-      "payout": 83790,
-      "probability": 0.0029510293582916684,
-      "expectedReturn": 0.8242224997708629,
-      "totalMin": 88750,
-      "totalMax": 88750
+      "odds": 281.9,
+      "popularity": 76,
+      "payout": 84570,
+      "probability": 0.0029643030868804023,
+      "expectedReturn": 0.8356370401915854,
+      "totalMin": 89560,
+      "totalMax": 89560
     },
     {
       "id": "T-2-8-16",
@@ -2256,13 +2110,13 @@
         "C.スミヨン"
       ],
       "stake": 100,
-      "odds": 765.7,
-      "popularity": 234,
-      "payout": 76570,
-      "probability": 0.0013316604177587912,
-      "expectedReturn": 1.0196523818779064,
-      "totalMin": 76570,
-      "totalMax": 76570
+      "odds": 767.4,
+      "popularity": 235,
+      "payout": 76740,
+      "probability": 0.0013444865723917757,
+      "expectedReturn": 1.0317589956534485,
+      "totalMin": 76740,
+      "totalMax": 76740
     },
     {
       "id": "T-2-10-8",
@@ -2284,13 +2138,13 @@
         "武豊"
       ],
       "stake": 300,
-      "odds": 260.1,
-      "popularity": 65,
-      "payout": 78030,
-      "probability": 0.0028404052477305434,
-      "expectedReturn": 0.7387894049347143,
-      "totalMin": 83390,
-      "totalMax": 83390
+      "odds": 260.9,
+      "popularity": 66,
+      "payout": 78270,
+      "probability": 0.0028534526716231623,
+      "expectedReturn": 0.744465802026483,
+      "totalMin": 83600,
+      "totalMax": 83600
     },
     {
       "id": "T-2-11-8",
@@ -2312,13 +2166,13 @@
         "武豊"
       ],
       "stake": 300,
-      "odds": 253.2,
-      "popularity": 61,
-      "payout": 75960,
-      "probability": 0.003182592544044398,
-      "expectedReturn": 0.8058324321520415,
-      "totalMin": 80920,
-      "totalMax": 80920
+      "odds": 254.8,
+      "popularity": 62,
+      "payout": 76440,
+      "probability": 0.003197338824004907,
+      "expectedReturn": 0.8146819323564504,
+      "totalMin": 81430,
+      "totalMax": 81430
     },
     {
       "id": "T-2-16-8",
@@ -2340,13 +2194,13 @@
         "武豊"
       ],
       "stake": 100,
-      "odds": 879.3,
+      "odds": 878.5,
       "popularity": 269,
-      "payout": 87930,
-      "probability": 0.0012952081669266814,
-      "expectedReturn": 1.138876541178631,
-      "totalMin": 87930,
-      "totalMax": 87930
+      "payout": 87850,
+      "probability": 0.001308160608360196,
+      "expectedReturn": 1.1492190944444323,
+      "totalMin": 87850,
+      "totalMax": 87850
     },
     {
       "id": "T-8-1-2",
@@ -2368,13 +2222,13 @@
         "戸崎圭太"
       ],
       "stake": 400,
-      "odds": 195.3,
+      "odds": 197.7,
       "popularity": 44,
-      "payout": 78120,
-      "probability": 0.003830643975588759,
-      "expectedReturn": 0.7481247684324847,
-      "totalMin": 83860,
-      "totalMax": 83860
+      "payout": 79080,
+      "probability": 0.0038476058895161795,
+      "expectedReturn": 0.7606716843573487,
+      "totalMin": 84860,
+      "totalMax": 84860
     },
     {
       "id": "T-8-1-10",
@@ -2396,13 +2250,13 @@
         "C.ルメール"
       ],
       "stake": 100,
-      "odds": 479.4,
-      "popularity": 148,
-      "payout": 47940,
-      "probability": 0.0029557305156371946,
-      "expectedReturn": 1.4169772091964712,
-      "totalMin": 72420,
-      "totalMax": 72420
+      "odds": 481.2,
+      "popularity": 150,
+      "payout": 48120,
+      "probability": 0.0029688495697582627,
+      "expectedReturn": 1.428610412967676,
+      "totalMin": 72480,
+      "totalMax": 72480
     },
     {
       "id": "T-8-1-11",
@@ -2423,14 +2277,14 @@
         "C.デムーロ",
         "岩田望来"
       ],
-      "stake": 100,
-      "odds": 504.1,
-      "popularity": 159,
-      "payout": 50410,
-      "probability": 0.003180505589286153,
-      "expectedReturn": 1.6032928675591498,
-      "totalMin": 75330,
-      "totalMax": 75330
+      "stake": 200,
+      "odds": 509.0,
+      "popularity": 160,
+      "payout": 101800,
+      "probability": 0.003194596361133204,
+      "expectedReturn": 1.6260495478168009,
+      "totalMin": 120640,
+      "totalMax": 120640
     },
     {
       "id": "T-8-1-13",
@@ -2452,41 +2306,13 @@
         "松山弘平"
       ],
       "stake": 100,
-      "odds": 736.1,
-      "popularity": 228,
-      "payout": 73610,
-      "probability": 0.0017381929321752922,
-      "expectedReturn": 1.2794838173742327,
-      "totalMin": 73610,
-      "totalMax": 73610
-    },
-    {
-      "id": "T-8-1-16",
-      "type": "3連単",
-      "group": "選別追加 / 3連単",
-      "numbers": [
-        8,
-        1,
-        16
-      ],
-      "names": [
-        "メイショウタバル",
-        "クロワデュノール",
-        "ゴリアット"
-      ],
-      "jockeys": [
-        "武豊",
-        "C.デムーロ",
-        "C.スミヨン"
-      ],
-      "stake": 100,
-      "odds": 1102.8,
-      "popularity": 325,
-      "payout": 110280,
-      "probability": 0.001439552496658864,
-      "expectedReturn": 1.5875384933153953,
-      "totalMin": 110280,
-      "totalMax": 110280
+      "odds": 735.8,
+      "popularity": 229,
+      "payout": 73580,
+      "probability": 0.0017338124712038693,
+      "expectedReturn": 1.2757392163118069,
+      "totalMin": 73580,
+      "totalMax": 73580
     },
     {
       "id": "T-8-2-1",
@@ -2508,13 +2334,13 @@
         "C.デムーロ"
       ],
       "stake": 300,
-      "odds": 251.6,
-      "popularity": 60,
-      "payout": 75480,
-      "probability": 0.0037010163314923697,
-      "expectedReturn": 0.9311757090034802,
-      "totalMin": 81220,
-      "totalMax": 81220
+      "odds": 254.5,
+      "popularity": 61,
+      "payout": 76350,
+      "probability": 0.0037171708766243934,
+      "expectedReturn": 0.9460199881009081,
+      "totalMin": 82130,
+      "totalMax": 82130
     },
     {
       "id": "T-8-2-10",
@@ -2536,13 +2362,13 @@
         "C.ルメール"
       ],
       "stake": 200,
-      "odds": 393.0,
-      "popularity": 117,
-      "payout": 78600,
-      "probability": 0.0024532095756279013,
-      "expectedReturn": 0.9641113632217652,
-      "totalMin": 83960,
-      "totalMax": 83960
+      "odds": 396.8,
+      "popularity": 119,
+      "payout": 79360,
+      "probability": 0.0024639144261150193,
+      "expectedReturn": 0.9776812442824396,
+      "totalMin": 84690,
+      "totalMax": 84690
     },
     {
       "id": "T-8-2-11",
@@ -2564,13 +2390,13 @@
         "岩田望来"
       ],
       "stake": 200,
-      "odds": 422.6,
-      "popularity": 129,
-      "payout": 84520,
-      "probability": 0.0026849437553427085,
-      "expectedReturn": 1.1346572310078287,
-      "totalMin": 89480,
-      "totalMax": 89480
+      "odds": 426.5,
+      "popularity": 132,
+      "payout": 85300,
+      "probability": 0.002696651503502575,
+      "expectedReturn": 1.1501218662438482,
+      "totalMin": 90290,
+      "totalMax": 90290
     },
     {
       "id": "T-8-2-16",
@@ -2592,13 +2418,13 @@
         "C.スミヨン"
       ],
       "stake": 100,
-      "odds": 1064.7,
+      "odds": 1073.0,
       "popularity": 313,
-      "payout": 106470,
-      "probability": 0.0012121121227533778,
-      "expectedReturn": 1.2905357770955215,
-      "totalMin": 106470,
-      "totalMax": 106470
+      "payout": 107300,
+      "probability": 0.0012236200906085377,
+      "expectedReturn": 1.312944357222961,
+      "totalMin": 107300,
+      "totalMax": 107300
     },
     {
       "id": "T-8-10-1",
@@ -2620,13 +2446,13 @@
         "C.デムーロ"
       ],
       "stake": 100,
-      "odds": 528.7,
-      "popularity": 165,
-      "payout": 52870,
-      "probability": 0.002711880417220973,
-      "expectedReturn": 1.4337711765847283,
-      "totalMin": 77350,
-      "totalMax": 77350
+      "odds": 531.5,
+      "popularity": 167,
+      "payout": 53150,
+      "probability": 0.0027235168401838596,
+      "expectedReturn": 1.4475492005577215,
+      "totalMin": 77510,
+      "totalMax": 77510
     },
     {
       "id": "T-8-10-2",
@@ -2648,13 +2474,13 @@
         "戸崎圭太"
       ],
       "stake": 200,
-      "odds": 425.3,
-      "popularity": 130,
-      "payout": 85060,
-      "probability": 0.0023313881509467865,
-      "expectedReturn": 0.9915393805976683,
-      "totalMin": 90420,
-      "totalMax": 90420
+      "odds": 426.3,
+      "popularity": 131,
+      "payout": 85260,
+      "probability": 0.002341368462849025,
+      "expectedReturn": 0.9981253757125395,
+      "totalMin": 90590,
+      "totalMax": 90590
     },
     {
       "id": "T-8-10-11",
@@ -2676,13 +2502,13 @@
         "岩田望来"
       ],
       "stake": 100,
-      "odds": 720.1,
-      "popularity": 221,
-      "payout": 72010,
-      "probability": 0.0019339796098748474,
-      "expectedReturn": 1.3926587170708777,
-      "totalMin": 91590,
-      "totalMax": 91590
+      "odds": 719.8,
+      "popularity": 224,
+      "payout": 71980,
+      "probability": 0.0019422623375863182,
+      "expectedReturn": 1.398040430594632,
+      "totalMin": 91620,
+      "totalMax": 91620
     },
     {
       "id": "T-8-11-1",
@@ -2704,13 +2530,13 @@
         "C.デムーロ"
       ],
       "stake": 100,
-      "odds": 603.8,
-      "popularity": 186,
-      "payout": 60380,
-      "probability": 0.0029594583764585873,
-      "expectedReturn": 1.786920967705695,
-      "totalMin": 85300,
-      "totalMax": 85300
+      "odds": 610.5,
+      "popularity": 188,
+      "payout": 61050,
+      "probability": 0.0029721981890306007,
+      "expectedReturn": 1.8145269944031819,
+      "totalMin": 79890,
+      "totalMax": 79890
     },
     {
       "id": "T-8-11-2",
@@ -2732,13 +2558,13 @@
         "戸崎圭太"
       ],
       "stake": 200,
-      "odds": 449.4,
-      "popularity": 140,
-      "payout": 89880,
-      "probability": 0.0025852712085986333,
-      "expectedReturn": 1.1618208811442259,
-      "totalMin": 94840,
-      "totalMax": 94840
+      "odds": 454.3,
+      "popularity": 141,
+      "payout": 90860,
+      "probability": 0.0025963821571509922,
+      "expectedReturn": 1.1795364139936957,
+      "totalMin": 95850,
+      "totalMax": 95850
     },
     {
       "id": "T-8-11-10",
@@ -2760,13 +2586,13 @@
         "C.ルメール"
       ],
       "stake": 100,
-      "odds": 805.0,
-      "popularity": 247,
-      "payout": 80500,
-      "probability": 0.001960100496654343,
-      "expectedReturn": 1.5778808998067462,
-      "totalMin": 100080,
-      "totalMax": 100080
+      "odds": 806.0,
+      "popularity": 248,
+      "payout": 80600,
+      "probability": 0.001968535334842637,
+      "expectedReturn": 1.5866394798831656,
+      "totalMin": 100240,
+      "totalMax": 100240
     },
     {
       "id": "T-8-11-13",
@@ -2788,13 +2614,13 @@
         "松山弘平"
       ],
       "stake": 100,
-      "odds": 1077.6,
-      "popularity": 317,
-      "payout": 107760,
-      "probability": 0.0011533060815582846,
-      "expectedReturn": 1.2428026334872075,
-      "totalMin": 107760,
-      "totalMax": 107760
+      "odds": 1087.0,
+      "popularity": 319,
+      "payout": 108700,
+      "probability": 0.0011502451612407814,
+      "expectedReturn": 1.2503164902687294,
+      "totalMin": 108700,
+      "totalMax": 108700
     },
     {
       "id": "T-8-13-1",
@@ -2816,13 +2642,13 @@
         "C.デムーロ"
       ],
       "stake": 100,
-      "odds": 918.0,
-      "popularity": 282,
-      "payout": 91800,
-      "probability": 0.0014964213843877458,
-      "expectedReturn": 1.3737148308679505,
-      "totalMin": 91800,
-      "totalMax": 91800
+      "odds": 917.9,
+      "popularity": 281,
+      "payout": 91790,
+      "probability": 0.0014913706828324357,
+      "expectedReturn": 1.3689291497718927,
+      "totalMin": 91790,
+      "totalMax": 91790
     },
     {
       "id": "T-8-13-11",
@@ -2844,41 +2670,41 @@
         "岩田望来"
       ],
       "stake": 100,
-      "odds": 1206.5,
+      "odds": 1208.8,
       "popularity": 345,
-      "payout": 120650,
-      "probability": 0.001068162556028081,
-      "expectedReturn": 1.28873812384788,
-      "totalMin": 120650,
-      "totalMax": 120650
+      "payout": 120880,
+      "probability": 0.0010645539234838352,
+      "expectedReturn": 1.2868327827072599,
+      "totalMin": 120880,
+      "totalMax": 120880
     },
     {
-      "id": "T-8-16-1",
+      "id": "T-8-16-2",
       "type": "3連単",
       "group": "選別追加 / 3連単",
       "numbers": [
         8,
         16,
-        1
+        2
       ],
       "names": [
         "メイショウタバル",
         "ゴリアット",
-        "クロワデュノール"
+        "ダノンデサイル"
       ],
       "jockeys": [
         "武豊",
         "C.スミヨン",
-        "C.デムーロ"
+        "戸崎圭太"
       ],
       "stake": 100,
-      "odds": 1370.5,
-      "popularity": 386,
-      "payout": 137050,
-      "probability": 0.0012225825504792395,
-      "expectedReturn": 1.6755493854317978,
-      "totalMin": 137050,
-      "totalMax": 137050
+      "odds": 1143.5,
+      "popularity": 331,
+      "payout": 114350,
+      "probability": 0.0010752549282582254,
+      "expectedReturn": 1.2295540104632807,
+      "totalMin": 114350,
+      "totalMax": 114350
     },
     {
       "id": "T-10-1-8",
@@ -2900,13 +2726,13 @@
         "武豊"
       ],
       "stake": 200,
-      "odds": 372.7,
+      "odds": 372.2,
       "popularity": 113,
-      "payout": 74540,
-      "probability": 0.003256197780087051,
-      "expectedReturn": 1.213584912638444,
-      "totalMin": 99020,
-      "totalMax": 99020
+      "payout": 74440,
+      "probability": 0.0032711623542085954,
+      "expectedReturn": 1.2175266282364392,
+      "totalMin": 98800,
+      "totalMax": 98800
     },
     {
       "id": "T-10-2-8",
@@ -2928,13 +2754,13 @@
         "武豊"
       ],
       "stake": 200,
-      "odds": 334.8,
+      "odds": 335.0,
       "popularity": 101,
-      "payout": 66960,
-      "probability": 0.002709218592321362,
-      "expectedReturn": 0.907046384709192,
-      "totalMin": 72320,
-      "totalMax": 72320
+      "payout": 67000,
+      "probability": 0.002721470452921244,
+      "expectedReturn": 0.9116926017286167,
+      "totalMin": 72330,
+      "totalMax": 72330
     },
     {
       "id": "T-10-8-1",
@@ -2956,13 +2782,13 @@
         "C.デムーロ"
       ],
       "stake": 100,
-      "odds": 494.2,
+      "odds": 492.6,
       "popularity": 154,
-      "payout": 49420,
-      "probability": 0.002830399298219802,
-      "expectedReturn": 1.3987833331802262,
-      "totalMin": 73900,
-      "totalMax": 73900
+      "payout": 49260,
+      "probability": 0.0028427152313154477,
+      "expectedReturn": 1.4003215229459895,
+      "totalMin": 73620,
+      "totalMax": 73620
     },
     {
       "id": "T-10-8-2",
@@ -2984,13 +2810,13 @@
         "戸崎圭太"
       ],
       "stake": 200,
-      "odds": 388.9,
+      "odds": 390.6,
       "popularity": 116,
-      "payout": 77780,
-      "probability": 0.0024367456085339057,
-      "expectedReturn": 0.947650367158836,
-      "totalMin": 83140,
-      "totalMax": 83140
+      "payout": 78120,
+      "probability": 0.002447328504668766,
+      "expectedReturn": 0.95592651392362,
+      "totalMin": 83450,
+      "totalMax": 83450
     },
     {
       "id": "T-10-8-11",
@@ -3012,13 +2838,13 @@
         "岩田望来"
       ],
       "stake": 100,
-      "odds": 701.4,
+      "odds": 701.3,
       "popularity": 210,
-      "payout": 70140,
-      "probability": 0.0020208367096864197,
-      "expectedReturn": 1.4174148681740548,
-      "totalMin": 89720,
-      "totalMax": 89720
+      "payout": 70130,
+      "probability": 0.0020296164314403493,
+      "expectedReturn": 1.423370003369117,
+      "totalMin": 89770,
+      "totalMax": 89770
     },
     {
       "id": "T-10-11-8",
@@ -3040,13 +2866,13 @@
         "武豊"
       ],
       "stake": 100,
-      "odds": 584.3,
+      "odds": 582.9,
       "popularity": 179,
-      "payout": 58430,
-      "probability": 0.0021582551072696645,
-      "expectedReturn": 1.2610684591776649,
-      "totalMin": 78010,
-      "totalMax": 78010
+      "payout": 58290,
+      "probability": 0.0021678658962932377,
+      "expectedReturn": 1.2636490309493282,
+      "totalMin": 77930,
+      "totalMax": 77930
     },
     {
       "id": "T-11-1-8",
@@ -3068,13 +2894,13 @@
         "武豊"
       ],
       "stake": 200,
-      "odds": 346.6,
+      "odds": 350.9,
       "popularity": 106,
-      "payout": 69320,
-      "probability": 0.0036091238606853334,
-      "expectedReturn": 1.2509223301135366,
-      "totalMin": 94240,
-      "totalMax": 94240
+      "payout": 70180,
+      "probability": 0.0036258540637743018,
+      "expectedReturn": 1.2723121909784025,
+      "totalMin": 89020,
+      "totalMax": 89020
     },
     {
       "id": "T-11-2-8",
@@ -3096,13 +2922,13 @@
         "武豊"
       ],
       "stake": 300,
-      "odds": 302.5,
-      "popularity": 82,
-      "payout": 90750,
-      "probability": 0.003073927448377083,
-      "expectedReturn": 0.9298630531340676,
-      "totalMin": 95710,
-      "totalMax": 95710
+      "odds": 304.9,
+      "popularity": 85,
+      "payout": 91470,
+      "probability": 0.0030880075645029767,
+      "expectedReturn": 0.9415335064169577,
+      "totalMin": 96460,
+      "totalMax": 96460
     },
     {
       "id": "T-11-8-1",
@@ -3123,14 +2949,14 @@
         "武豊",
         "C.デムーロ"
       ],
-      "stake": 100,
-      "odds": 501.8,
-      "popularity": 157,
-      "payout": 50180,
-      "probability": 0.0031305533908945384,
-      "expectedReturn": 1.5709116915508792,
-      "totalMin": 75100,
-      "totalMax": 75100
+      "stake": 200,
+      "odds": 507.9,
+      "popularity": 159,
+      "payout": 101580,
+      "probability": 0.003144279832206217,
+      "expectedReturn": 1.5969797267775376,
+      "totalMin": 120420,
+      "totalMax": 120420
     },
     {
       "id": "T-11-8-2",
@@ -3152,13 +2978,13 @@
         "戸崎圭太"
       ],
       "stake": 200,
-      "odds": 360.8,
-      "popularity": 108,
-      "payout": 72160,
-      "probability": 0.002744614295213474,
-      "expectedReturn": 0.9902568377130214,
-      "totalMin": 77120,
-      "totalMax": 77120
+      "odds": 365.0,
+      "popularity": 110,
+      "payout": 73000,
+      "probability": 0.002756642888647109,
+      "expectedReturn": 1.0061746543561947,
+      "totalMin": 77990,
+      "totalMax": 77990
     },
     {
       "id": "T-11-8-10",
@@ -3180,13 +3006,13 @@
         "C.ルメール"
       ],
       "stake": 100,
-      "odds": 661.8,
-      "popularity": 197,
-      "payout": 66180,
-      "probability": 0.002074662393772619,
-      "expectedReturn": 1.3730115721987193,
-      "totalMin": 85760,
-      "totalMax": 85760
+      "odds": 666.7,
+      "popularity": 198,
+      "payout": 66670,
+      "probability": 0.0020837576138208703,
+      "expectedReturn": 1.3892412011343742,
+      "totalMin": 86310,
+      "totalMax": 86310
     },
     {
       "id": "T-11-8-13",
@@ -3208,13 +3034,13 @@
         "松山弘平"
       ],
       "stake": 100,
-      "odds": 910.4,
-      "popularity": 278,
-      "payout": 91040,
-      "probability": 0.0012207703539756272,
-      "expectedReturn": 1.111389330259411,
-      "totalMin": 91040,
-      "totalMax": 91040
+      "odds": 918.2,
+      "popularity": 283,
+      "payout": 91820,
+      "probability": 0.001217628309276022,
+      "expectedReturn": 1.1180263135772435,
+      "totalMin": 91820,
+      "totalMax": 91820
     },
     {
       "id": "T-11-10-8",
@@ -3236,13 +3062,41 @@
         "武豊"
       ],
       "stake": 100,
-      "odds": 547.0,
-      "popularity": 168,
-      "payout": 54700,
-      "probability": 0.002186264146105929,
-      "expectedReturn": 1.1958864879199431,
-      "totalMin": 74280,
-      "totalMax": 74280
+      "odds": 549.5,
+      "popularity": 169,
+      "payout": 54950,
+      "probability": 0.002196041041957473,
+      "expectedReturn": 1.2067245525556314,
+      "totalMin": 74590,
+      "totalMax": 74590
+    },
+    {
+      "id": "T-11-13-8",
+      "type": "3連単",
+      "group": "選別追加 / 3連単",
+      "numbers": [
+        11,
+        13,
+        8
+      ],
+      "names": [
+        "レガレイラ",
+        "ロブチェン",
+        "メイショウタバル"
+      ],
+      "jockeys": [
+        "岩田望来",
+        "松山弘平",
+        "武豊"
+      ],
+      "stake": 100,
+      "odds": 833.1,
+      "popularity": 257,
+      "payout": 83310,
+      "probability": 0.001199026438204806,
+      "expectedReturn": 0.9989089256684238,
+      "totalMin": 83310,
+      "totalMax": 83310
     },
     {
       "id": "T-13-8-1",
@@ -3264,153 +3118,97 @@
         "C.デムーロ"
       ],
       "stake": 100,
-      "odds": 846.0,
+      "odds": 847.0,
       "popularity": 262,
-      "payout": 84600,
-      "probability": 0.0014747522003244952,
-      "expectedReturn": 1.247640361474523,
-      "totalMin": 84600,
-      "totalMax": 84600
+      "payout": 84700,
+      "probability": 0.001468932907571257,
+      "expectedReturn": 1.2441861727128545,
+      "totalMin": 84700,
+      "totalMax": 84700
     },
     {
-      "id": "T-14-1-2",
+      "id": "T-13-8-11",
       "type": "3連単",
       "group": "選別追加 / 3連単",
       "numbers": [
-        14,
-        1,
-        2
-      ],
-      "names": [
-        "ジュウリョクピエロ",
-        "クロワデュノール",
-        "ダノンデサイル"
-      ],
-      "jockeys": [
-        "今村聖奈",
-        "C.デムーロ",
-        "戸崎圭太"
-      ],
-      "stake": 100,
-      "odds": 810.8,
-      "popularity": 249,
-      "payout": 81080,
-      "probability": 0.0015874858999449261,
-      "expectedReturn": 1.2871335676753461,
-      "totalMin": 81080,
-      "totalMax": 81080
-    },
-    {
-      "id": "T-14-2-1",
-      "type": "3連単",
-      "group": "選別追加 / 3連単",
-      "numbers": [
-        14,
-        2,
-        1
-      ],
-      "names": [
-        "ジュウリョクピエロ",
-        "ダノンデサイル",
-        "クロワデュノール"
-      ],
-      "jockeys": [
-        "今村聖奈",
-        "戸崎圭太",
-        "C.デムーロ"
-      ],
-      "stake": 100,
-      "odds": 912.2,
-      "popularity": 279,
-      "payout": 91220,
-      "probability": 0.0015547893476562853,
-      "expectedReturn": 1.4182788429320636,
-      "totalMin": 91220,
-      "totalMax": 91220
-    },
-    {
-      "id": "T-14-2-10",
-      "type": "3連単",
-      "group": "選別追加 / 3連単",
-      "numbers": [
-        14,
-        2,
-        10
-      ],
-      "names": [
-        "ジュウリョクピエロ",
-        "ダノンデサイル",
-        "マスカレードボール"
-      ],
-      "jockeys": [
-        "今村聖奈",
-        "戸崎圭太",
-        "C.ルメール"
-      ],
-      "stake": 100,
-      "odds": 1362.6,
-      "popularity": 383,
-      "payout": 136260,
-      "probability": 0.0010404138830201054,
-      "expectedReturn": 1.4176679570031956,
-      "totalMin": 136260,
-      "totalMax": 136260
-    },
-    {
-      "id": "T-14-2-11",
-      "type": "3連単",
-      "group": "選別追加 / 3連単",
-      "numbers": [
-        14,
-        2,
+        13,
+        8,
         11
       ],
       "names": [
-        "ジュウリョクピエロ",
-        "ダノンデサイル",
+        "ロブチェン",
+        "メイショウタバル",
         "レガレイラ"
       ],
       "jockeys": [
-        "今村聖奈",
-        "戸崎圭太",
+        "松山弘平",
+        "武豊",
         "岩田望来"
       ],
       "stake": 100,
-      "odds": 1086.6,
-      "popularity": 319,
-      "payout": 108660,
-      "probability": 0.0011744273495693438,
-      "expectedReturn": 1.276132758042049,
-      "totalMin": 108660,
-      "totalMax": 108660
+      "odds": 1181.9,
+      "popularity": 340,
+      "payout": 118190,
+      "probability": 0.0010500716663911969,
+      "expectedReturn": 1.2410797025077556,
+      "totalMin": 118190,
+      "totalMax": 118190
     },
     {
-      "id": "T-16-1-8",
+      "id": "T-13-11-8",
+      "type": "3連単",
+      "group": "選別追加 / 3連単",
+      "numbers": [
+        13,
+        11,
+        8
+      ],
+      "names": [
+        "ロブチェン",
+        "レガレイラ",
+        "メイショウタバル"
+      ],
+      "jockeys": [
+        "松山弘平",
+        "岩田望来",
+        "武豊"
+      ],
+      "stake": 100,
+      "odds": 994.1,
+      "popularity": 300,
+      "payout": 99410,
+      "probability": 0.0011172310773582771,
+      "expectedReturn": 1.1106394140018632,
+      "totalMin": 99410,
+      "totalMax": 99410
+    },
+    {
+      "id": "T-16-1-11",
       "type": "3連単",
       "group": "選別追加 / 3連単",
       "numbers": [
         16,
         1,
-        8
+        11
       ],
       "names": [
         "ゴリアット",
         "クロワデュノール",
-        "メイショウタバル"
+        "レガレイラ"
       ],
       "jockeys": [
         "C.スミヨン",
         "C.デムーロ",
-        "武豊"
+        "岩田望来"
       ],
-      "stake": 100,
-      "odds": 1273.0,
-      "popularity": 360,
-      "payout": 127300,
-      "probability": 0.0013541922573863422,
-      "expectedReturn": 1.7238867436528136,
-      "totalMin": 127300,
-      "totalMax": 127300
+      "stake": 200,
+      "odds": 519.9,
+      "popularity": 164,
+      "payout": 103980,
+      "probability": 0.002256734362114373,
+      "expectedReturn": 1.1732761948632626,
+      "totalMin": 103980,
+      "totalMax": 103980
     },
     {
       "id": "T-16-2-8",
@@ -3432,13 +3230,13 @@
         "武豊"
       ],
       "stake": 100,
-      "odds": 1249.1,
+      "odds": 1252.8,
       "popularity": 351,
-      "payout": 124910,
-      "probability": 0.0011508809623935734,
-      "expectedReturn": 1.4375654101258126,
-      "totalMin": 124910,
-      "totalMax": 124910
+      "payout": 125280,
+      "probability": 0.0011625830612528162,
+      "expectedReturn": 1.456484059137528,
+      "totalMin": 125280,
+      "totalMax": 125280
     },
     {
       "id": "T-16-8-2",
@@ -3460,13 +3258,13 @@
         "戸崎圭太"
       ],
       "stake": 100,
-      "odds": 1299.7,
-      "popularity": 369,
-      "payout": 129970,
-      "probability": 0.0010397023904594603,
-      "expectedReturn": 1.3513011968801607,
-      "totalMin": 129970,
-      "totalMax": 129970
+      "odds": 1289.1,
+      "popularity": 368,
+      "payout": 128910,
+      "probability": 0.0010500633808921554,
+      "expectedReturn": 1.3536367043080775,
+      "totalMin": 128910,
+      "totalMax": 128910
     },
     {
       "id": "T-16-10-11",
@@ -3488,41 +3286,41 @@
         "岩田望来"
       ],
       "stake": 100,
-      "odds": 729.4,
-      "popularity": 224,
-      "payout": 72940,
-      "probability": 0.0013769100899483906,
-      "expectedReturn": 1.004318219608356,
-      "totalMin": 72940,
-      "totalMax": 72940
+      "odds": 719.0,
+      "popularity": 223,
+      "payout": 71900,
+      "probability": 0.0013907632161161442,
+      "expectedReturn": 0.9999587523875078,
+      "totalMin": 71900,
+      "totalMax": 71900
     },
     {
-      "id": "T-16-11-10",
+      "id": "T-16-11-1",
       "type": "3連単",
       "group": "選別追加 / 3連単",
       "numbers": [
         16,
         11,
-        10
+        1
       ],
       "names": [
         "ゴリアット",
         "レガレイラ",
-        "マスカレードボール"
+        "クロワデュノール"
       ],
       "jockeys": [
         "C.スミヨン",
         "岩田望来",
-        "C.ルメール"
+        "C.デムーロ"
       ],
-      "stake": 100,
-      "odds": 716.1,
-      "popularity": 217,
-      "payout": 71610,
-      "probability": 0.0014013451297664658,
-      "expectedReturn": 1.0035032474257661,
-      "totalMin": 71610,
-      "totalMax": 71610
+      "stake": 200,
+      "odds": 575.9,
+      "popularity": 178,
+      "payout": 115180,
+      "probability": 0.0021201245257869263,
+      "expectedReturn": 1.2209797144006909,
+      "totalMin": 115180,
+      "totalMax": 115180
     }
   ],
   "batches": [
@@ -3616,14 +3414,14 @@
       "mode": "2頭軸流し",
       "sets": [
         [
-          1,
-          6
+          6,
+          11
         ],
         [
+          2,
+          8,
           10,
-          11,
           13,
-          14,
           16
         ]
       ],
@@ -3631,36 +3429,36 @@
       "count": 5,
       "total": 500,
       "ticketIds": [
-        "F-1-6-10",
-        "F-1-6-11",
-        "F-1-6-13",
-        "F-1-6-14",
-        "F-1-6-16"
+        "F-2-6-11",
+        "F-6-8-11",
+        "F-6-10-11",
+        "F-6-11-13",
+        "F-6-11-16"
       ],
       "expanded": [
         [
-          1,
-          6,
-          10
-        ],
-        [
-          1,
+          2,
           6,
           11
         ],
         [
-          1,
           6,
+          8,
+          11
+        ],
+        [
+          6,
+          10,
+          11
+        ],
+        [
+          6,
+          11,
           13
         ],
         [
-          1,
           6,
-          14
-        ],
-        [
-          1,
-          6,
+          11,
           16
         ]
       ],
@@ -3674,117 +3472,23 @@
       "mode": "2頭軸流し",
       "sets": [
         [
-          6,
-          11
-        ],
-        [
-          2,
-          8,
-          10,
-          13
-        ]
-      ],
-      "perTicketStake": 100,
-      "count": 4,
-      "total": 400,
-      "ticketIds": [
-        "F-2-6-11",
-        "F-6-8-11",
-        "F-6-10-11",
-        "F-6-11-13"
-      ],
-      "expanded": [
-        [
-          2,
-          6,
-          11
-        ],
-        [
-          6,
-          8,
-          11
-        ],
-        [
-          6,
-          10,
-          11
-        ],
-        [
-          6,
-          11,
-          13
-        ]
-      ],
-      "groups": [
-        "選別追加 / 3連複"
-      ]
-    },
-    {
-      "id": "G04",
-      "type": "3連複",
-      "mode": "2頭軸流し",
-      "sets": [
-        [
-          1,
-          8
-        ],
-        [
-          10,
-          11,
-          14
-        ]
-      ],
-      "perTicketStake": 300,
-      "count": 3,
-      "total": 900,
-      "ticketIds": [
-        "F-1-8-10",
-        "F-1-8-11",
-        "F-1-8-14"
-      ],
-      "expanded": [
-        [
-          1,
-          8,
-          10
-        ],
-        [
-          1,
-          8,
-          11
-        ],
-        [
-          1,
-          8,
-          14
-        ]
-      ],
-      "groups": [
-        "上位5頭必須 / 3連複",
-        "選別追加 / 3連複"
-      ]
-    },
-    {
-      "id": "G05",
-      "type": "3連複",
-      "mode": "2頭軸流し",
-      "sets": [
-        [
           1,
           11
         ],
         [
           4,
           5,
+          8,
           12
         ]
       ],
       "perTicketStake": 200,
-      "count": 3,
-      "total": 600,
+      "count": 4,
+      "total": 800,
       "ticketIds": [
         "F-1-4-11",
         "F-1-5-11",
+        "F-1-8-11",
         "F-1-11-12"
       ],
       "expanded": [
@@ -3800,8 +3504,109 @@
         ],
         [
           1,
+          8,
+          11
+        ],
+        [
+          1,
           11,
           12
+        ]
+      ],
+      "groups": [
+        "上位5頭必須 / 3連複",
+        "選別追加 / 3連複"
+      ]
+    },
+    {
+      "id": "G04",
+      "type": "3連複",
+      "mode": "2頭軸流し",
+      "sets": [
+        [
+          8,
+          12
+        ],
+        [
+          1,
+          2,
+          10,
+          13
+        ]
+      ],
+      "perTicketStake": 100,
+      "count": 4,
+      "total": 400,
+      "ticketIds": [
+        "F-1-8-12",
+        "F-2-8-12",
+        "F-8-10-12",
+        "F-8-12-13"
+      ],
+      "expanded": [
+        [
+          1,
+          8,
+          12
+        ],
+        [
+          2,
+          8,
+          12
+        ],
+        [
+          8,
+          10,
+          12
+        ],
+        [
+          8,
+          12,
+          13
+        ]
+      ],
+      "groups": [
+        "選別追加 / 3連複"
+      ]
+    },
+    {
+      "id": "G05",
+      "type": "3連複",
+      "mode": "2頭軸流し",
+      "sets": [
+        [
+          1,
+          6
+        ],
+        [
+          10,
+          13,
+          16
+        ]
+      ],
+      "perTicketStake": 100,
+      "count": 3,
+      "total": 300,
+      "ticketIds": [
+        "F-1-6-10",
+        "F-1-6-13",
+        "F-1-6-16"
+      ],
+      "expanded": [
+        [
+          1,
+          6,
+          10
+        ],
+        [
+          1,
+          6,
+          13
+        ],
+        [
+          1,
+          6,
+          16
         ]
       ],
       "groups": [
@@ -3815,40 +3620,34 @@
       "sets": [
         [
           1,
-          12
+          11
         ],
         [
-          8,
-          13,
-          14
+          6,
+          15
         ]
       ],
-      "perTicketStake": 100,
-      "count": 3,
-      "total": 300,
+      "perTicketStake": 1000,
+      "count": 2,
+      "total": 2000,
       "ticketIds": [
-        "F-1-8-12",
-        "F-1-12-13",
-        "F-1-12-14"
+        "F-1-6-11",
+        "F-1-11-15"
       ],
       "expanded": [
         [
           1,
-          8,
-          12
+          6,
+          11
         ],
         [
           1,
-          12,
-          13
-        ],
-        [
-          1,
-          12,
-          14
+          11,
+          15
         ]
       ],
       "groups": [
+        "注目・漏れ補完6組 / 3連複",
         "選別追加 / 3連複"
       ]
     },
@@ -3858,76 +3657,40 @@
       "mode": "2頭軸流し",
       "sets": [
         [
-          10,
-          14
-        ],
-        [
-          1,
-          11
-        ]
-      ],
-      "perTicketStake": 400,
-      "count": 2,
-      "total": 800,
-      "ticketIds": [
-        "F-1-10-14",
-        "F-10-11-14"
-      ],
-      "expanded": [
-        [
-          1,
-          10,
-          14
-        ],
-        [
-          10,
-          11,
-          14
-        ]
-      ],
-      "groups": [
-        "選別追加 / 3連複"
-      ]
-    },
-    {
-      "id": "G08",
-      "type": "3連複",
-      "mode": "2頭軸流し",
-      "sets": [
-        [
           8,
-          16
+          10
         ],
         [
-          10,
-          11
+          1,
+          16
         ]
       ],
       "perTicketStake": 300,
       "count": 2,
       "total": 600,
       "ticketIds": [
-        "F-8-10-16",
-        "F-8-11-16"
+        "F-1-8-10",
+        "F-8-10-16"
       ],
       "expanded": [
+        [
+          1,
+          8,
+          10
+        ],
         [
           8,
           10,
           16
-        ],
-        [
-          8,
-          11,
-          16
         ]
       ],
       "groups": [
+        "上位5頭必須 / 3連複",
         "選別追加 / 3連複"
       ]
     },
     {
-      "id": "G09",
+      "id": "G08",
       "type": "3連複",
       "mode": "2頭軸流し",
       "sets": [
@@ -3964,44 +3727,7 @@
       ]
     },
     {
-      "id": "G10",
-      "type": "3連複",
-      "mode": "2頭軸流し",
-      "sets": [
-        [
-          8,
-          14
-        ],
-        [
-          10,
-          11
-        ]
-      ],
-      "perTicketStake": 200,
-      "count": 2,
-      "total": 400,
-      "ticketIds": [
-        "F-8-10-14",
-        "F-8-11-14"
-      ],
-      "expanded": [
-        [
-          8,
-          10,
-          14
-        ],
-        [
-          8,
-          11,
-          14
-        ]
-      ],
-      "groups": [
-        "選別追加 / 3連複"
-      ]
-    },
-    {
-      "id": "G11",
+      "id": "G09",
       "type": "3連複",
       "mode": "2頭軸流し",
       "sets": [
@@ -4038,74 +3764,36 @@
       ]
     },
     {
-      "id": "G12",
-      "type": "3連複",
-      "mode": "2頭軸流し",
-      "sets": [
-        [
-          2,
-          8
-        ],
-        [
-          1,
-          12
-        ]
-      ],
-      "perTicketStake": 100,
-      "count": 2,
-      "total": 200,
-      "ticketIds": [
-        "F-1-2-8",
-        "F-2-8-12"
-      ],
-      "expanded": [
-        [
-          1,
-          2,
-          8
-        ],
-        [
-          2,
-          8,
-          12
-        ]
-      ],
-      "groups": [
-        "上位5頭必須 / 3連複",
-        "選別追加 / 3連複"
-      ]
-    },
-    {
-      "id": "G13",
+      "id": "G10",
       "type": "3連複",
       "mode": "2頭軸流し",
       "sets": [
         [
           8,
+          11
+        ],
+        [
+          5,
           10
-        ],
-        [
-          11,
-          12
         ]
       ],
       "perTicketStake": 100,
       "count": 2,
       "total": 200,
       "ticketIds": [
-        "F-8-10-11",
-        "F-8-10-12"
+        "F-5-8-11",
+        "F-8-10-11"
       ],
       "expanded": [
         [
+          5,
           8,
-          10,
           11
         ],
         [
           8,
           10,
-          12
+          11
         ]
       ],
       "groups": [
@@ -4114,7 +3802,7 @@
       ]
     },
     {
-      "id": "G14",
+      "id": "G11",
       "type": "3連複",
       "mode": "通常",
       "sets": [
@@ -4128,9 +3816,9 @@
           11
         ]
       ],
-      "perTicketStake": 5300,
+      "perTicketStake": 5200,
       "count": 1,
-      "total": 5300,
+      "total": 5200,
       "ticketIds": [
         "F-1-2-11"
       ],
@@ -4146,7 +3834,7 @@
       ]
     },
     {
-      "id": "G15",
+      "id": "G12",
       "type": "3連複",
       "mode": "通常",
       "sets": [
@@ -4178,7 +3866,7 @@
       ]
     },
     {
-      "id": "G16",
+      "id": "G13",
       "type": "3連複",
       "mode": "通常",
       "sets": [
@@ -4210,7 +3898,7 @@
       ]
     },
     {
-      "id": "G17",
+      "id": "G14",
       "type": "3連複",
       "mode": "通常",
       "sets": [
@@ -4242,7 +3930,7 @@
       ]
     },
     {
-      "id": "G18",
+      "id": "G15",
       "type": "3連複",
       "mode": "通常",
       "sets": [
@@ -4274,7 +3962,7 @@
       ]
     },
     {
-      "id": "G19",
+      "id": "G16",
       "type": "3連複",
       "mode": "通常",
       "sets": [
@@ -4306,7 +3994,7 @@
       ]
     },
     {
-      "id": "G20",
+      "id": "G17",
       "type": "3連複",
       "mode": "通常",
       "sets": [
@@ -4338,7 +4026,7 @@
       ]
     },
     {
-      "id": "G21",
+      "id": "G18",
       "type": "3連複",
       "mode": "通常",
       "sets": [
@@ -4370,7 +4058,7 @@
       ]
     },
     {
-      "id": "G22",
+      "id": "G19",
       "type": "3連複",
       "mode": "通常",
       "sets": [
@@ -4402,71 +4090,7 @@
       ]
     },
     {
-      "id": "G23",
-      "type": "3連複",
-      "mode": "通常",
-      "sets": [
-        [
-          1
-        ],
-        [
-          11
-        ],
-        [
-          15
-        ]
-      ],
-      "perTicketStake": 1000,
-      "count": 1,
-      "total": 1000,
-      "ticketIds": [
-        "F-1-11-15"
-      ],
-      "expanded": [
-        [
-          1,
-          11,
-          15
-        ]
-      ],
-      "groups": [
-        "注目・漏れ補完6組 / 3連複"
-      ]
-    },
-    {
-      "id": "G24",
-      "type": "3連複",
-      "mode": "通常",
-      "sets": [
-        [
-          1
-        ],
-        [
-          11
-        ],
-        [
-          14
-        ]
-      ],
-      "perTicketStake": 500,
-      "count": 1,
-      "total": 500,
-      "ticketIds": [
-        "F-1-11-14"
-      ],
-      "expanded": [
-        [
-          1,
-          11,
-          14
-        ]
-      ],
-      "groups": [
-        "選別追加 / 3連複"
-      ]
-    },
-    {
-      "id": "G25",
+      "id": "G20",
       "type": "3連複",
       "mode": "通常",
       "sets": [
@@ -4480,9 +4104,9 @@
           12
         ]
       ],
-      "perTicketStake": 500,
+      "perTicketStake": 1000,
       "count": 1,
-      "total": 500,
+      "total": 1000,
       "ticketIds": [
         "F-8-11-12"
       ],
@@ -4498,7 +4122,103 @@
       ]
     },
     {
-      "id": "G26",
+      "id": "G21",
+      "type": "3連複",
+      "mode": "通常",
+      "sets": [
+        [
+          1
+        ],
+        [
+          8
+        ],
+        [
+          16
+        ]
+      ],
+      "perTicketStake": 500,
+      "count": 1,
+      "total": 500,
+      "ticketIds": [
+        "F-1-8-16"
+      ],
+      "expanded": [
+        [
+          1,
+          8,
+          16
+        ]
+      ],
+      "groups": [
+        "選別追加 / 3連複"
+      ]
+    },
+    {
+      "id": "G22",
+      "type": "3連複",
+      "mode": "通常",
+      "sets": [
+        [
+          8
+        ],
+        [
+          11
+        ],
+        [
+          16
+        ]
+      ],
+      "perTicketStake": 300,
+      "count": 1,
+      "total": 300,
+      "ticketIds": [
+        "F-8-11-16"
+      ],
+      "expanded": [
+        [
+          8,
+          11,
+          16
+        ]
+      ],
+      "groups": [
+        "選別追加 / 3連複"
+      ]
+    },
+    {
+      "id": "G23",
+      "type": "3連複",
+      "mode": "通常",
+      "sets": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          6
+        ]
+      ],
+      "perTicketStake": 200,
+      "count": 1,
+      "total": 200,
+      "ticketIds": [
+        "F-1-2-6"
+      ],
+      "expanded": [
+        [
+          1,
+          2,
+          6
+        ]
+      ],
+      "groups": [
+        "選別追加 / 3連複"
+      ]
+    },
+    {
+      "id": "G24",
       "type": "3連複",
       "mode": "通常",
       "sets": [
@@ -4530,7 +4250,7 @@
       ]
     },
     {
-      "id": "G27",
+      "id": "G25",
       "type": "3連複",
       "mode": "通常",
       "sets": [
@@ -4562,7 +4282,39 @@
       ]
     },
     {
-      "id": "G28",
+      "id": "G26",
+      "type": "3連複",
+      "mode": "通常",
+      "sets": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          8
+        ]
+      ],
+      "perTicketStake": 100,
+      "count": 1,
+      "total": 100,
+      "ticketIds": [
+        "F-1-2-8"
+      ],
+      "expanded": [
+        [
+          1,
+          2,
+          8
+        ]
+      ],
+      "groups": [
+        "上位5頭必須 / 3連複"
+      ]
+    },
+    {
+      "id": "G27",
       "type": "3連複",
       "mode": "通常",
       "sets": [
@@ -4594,31 +4346,63 @@
       ]
     },
     {
-      "id": "G29",
+      "id": "G28",
       "type": "3連複",
       "mode": "通常",
       "sets": [
         [
-          8
+          1
         ],
         [
-          14
+          12
         ],
         [
-          16
+          13
         ]
       ],
       "perTicketStake": 100,
       "count": 1,
       "total": 100,
       "ticketIds": [
-        "F-8-14-16"
+        "F-1-12-13"
       ],
       "expanded": [
         [
-          8,
-          14,
-          16
+          1,
+          12,
+          13
+        ]
+      ],
+      "groups": [
+        "選別追加 / 3連複"
+      ]
+    },
+    {
+      "id": "G29",
+      "type": "3連複",
+      "mode": "通常",
+      "sets": [
+        [
+          6
+        ],
+        [
+          10
+        ],
+        [
+          13
+        ]
+      ],
+      "perTicketStake": 100,
+      "count": 1,
+      "total": 100,
+      "ticketIds": [
+        "F-6-10-13"
+      ],
+      "expanded": [
+        [
+          6,
+          10,
+          13
         ]
       ],
       "groups": [
@@ -4627,6 +4411,64 @@
     },
     {
       "id": "G30",
+      "type": "3連単",
+      "mode": "BOX",
+      "sets": [
+        [
+          8,
+          11,
+          13
+        ]
+      ],
+      "perTicketStake": 100,
+      "count": 6,
+      "total": 600,
+      "ticketIds": [
+        "T-8-11-13",
+        "T-8-13-11",
+        "T-11-8-13",
+        "T-11-13-8",
+        "T-13-8-11",
+        "T-13-11-8"
+      ],
+      "expanded": [
+        [
+          8,
+          11,
+          13
+        ],
+        [
+          8,
+          13,
+          11
+        ],
+        [
+          11,
+          8,
+          13
+        ],
+        [
+          11,
+          13,
+          8
+        ],
+        [
+          13,
+          8,
+          11
+        ],
+        [
+          13,
+          11,
+          8
+        ]
+      ],
+      "groups": [
+        "選別追加 / 3連単"
+      ]
+    },
+    {
+      "id": "G31",
       "type": "3連単",
       "mode": "BOX",
       "sets": [
@@ -4684,7 +4526,65 @@
       ]
     },
     {
-      "id": "G31",
+      "id": "G32",
+      "type": "3連単",
+      "mode": "BOX",
+      "sets": [
+        [
+          2,
+          8,
+          16
+        ]
+      ],
+      "perTicketStake": 100,
+      "count": 6,
+      "total": 600,
+      "ticketIds": [
+        "T-2-8-16",
+        "T-2-16-8",
+        "T-8-2-16",
+        "T-8-16-2",
+        "T-16-2-8",
+        "T-16-8-2"
+      ],
+      "expanded": [
+        [
+          2,
+          8,
+          16
+        ],
+        [
+          2,
+          16,
+          8
+        ],
+        [
+          8,
+          2,
+          16
+        ],
+        [
+          8,
+          16,
+          2
+        ],
+        [
+          16,
+          2,
+          8
+        ],
+        [
+          16,
+          8,
+          2
+        ]
+      ],
+      "groups": [
+        "選別追加 / 3連単"
+      ]
+    },
+    {
+      "id": "G33",
       "type": "3連単",
       "mode": "BOX",
       "sets": [
@@ -4742,7 +4642,7 @@
       ]
     },
     {
-      "id": "G32",
+      "id": "G34",
       "type": "3連単",
       "mode": "BOX",
       "sets": [
@@ -4800,65 +4700,7 @@
       ]
     },
     {
-      "id": "G33",
-      "type": "3連単",
-      "mode": "BOX",
-      "sets": [
-        [
-          1,
-          8,
-          11
-        ]
-      ],
-      "perTicketStake": 100,
-      "count": 6,
-      "total": 600,
-      "ticketIds": [
-        "T-1-8-11",
-        "T-1-11-8",
-        "T-8-1-11",
-        "T-8-11-1",
-        "T-11-1-8",
-        "T-11-8-1"
-      ],
-      "expanded": [
-        [
-          1,
-          8,
-          11
-        ],
-        [
-          1,
-          11,
-          8
-        ],
-        [
-          8,
-          1,
-          11
-        ],
-        [
-          8,
-          11,
-          1
-        ],
-        [
-          11,
-          1,
-          8
-        ],
-        [
-          11,
-          8,
-          1
-        ]
-      ],
-      "groups": [
-        "上位5頭必須 / 3連単"
-      ]
-    },
-    {
-      "id": "G34",
+      "id": "G35",
       "type": "3連単",
       "mode": "BOX",
       "sets": [
@@ -4916,130 +4758,38 @@
       ]
     },
     {
-      "id": "G35",
-      "type": "3連単",
-      "mode": "フォーメーション",
-      "sets": [
-        [
-          1,
-          2
-        ],
-        [
-          8
-        ],
-        [
-          10,
-          11,
-          16
-        ]
-      ],
-      "perTicketStake": 100,
-      "count": 6,
-      "total": 600,
-      "ticketIds": [
-        "T-1-8-10",
-        "T-1-8-11",
-        "T-1-8-16",
-        "T-2-8-10",
-        "T-2-8-11",
-        "T-2-8-16"
-      ],
-      "expanded": [
-        [
-          1,
-          8,
-          10
-        ],
-        [
-          1,
-          8,
-          11
-        ],
-        [
-          1,
-          8,
-          16
-        ],
-        [
-          2,
-          8,
-          10
-        ],
-        [
-          2,
-          8,
-          11
-        ],
-        [
-          2,
-          8,
-          16
-        ]
-      ],
-      "groups": [
-        "上位5頭必須 / 3連単",
-        "選別追加 / 3連単"
-      ]
-    },
-    {
       "id": "G36",
       "type": "3連単",
       "mode": "フォーメーション",
       "sets": [
         [
-          1,
-          2
-        ],
-        [
-          10,
-          11,
+          8,
           16
         ],
         [
-          8
+          1
+        ],
+        [
+          11
         ]
       ],
-      "perTicketStake": 100,
-      "count": 6,
-      "total": 600,
+      "perTicketStake": 200,
+      "count": 2,
+      "total": 400,
       "ticketIds": [
-        "T-1-10-8",
-        "T-1-11-8",
-        "T-1-16-8",
-        "T-2-10-8",
-        "T-2-11-8",
-        "T-2-16-8"
+        "T-8-1-11",
+        "T-16-1-11"
       ],
       "expanded": [
         [
+          8,
           1,
-          10,
-          8
+          11
         ],
         [
-          1,
-          11,
-          8
-        ],
-        [
-          1,
           16,
-          8
-        ],
-        [
-          2,
-          10,
-          8
-        ],
-        [
-          2,
-          11,
-          8
-        ],
-        [
-          2,
-          16,
-          8
+          1,
+          11
         ]
       ],
       "groups": [
@@ -5053,51 +4803,37 @@
       "mode": "フォーメーション",
       "sets": [
         [
-          11,
-          16
-        ],
-        [
-          1,
           2
         ],
         [
           8
+        ],
+        [
+          10,
+          11
         ]
       ],
       "perTicketStake": 100,
-      "count": 4,
-      "total": 400,
+      "count": 2,
+      "total": 200,
       "ticketIds": [
-        "T-11-1-8",
-        "T-11-2-8",
-        "T-16-1-8",
-        "T-16-2-8"
+        "T-2-8-10",
+        "T-2-8-11"
       ],
       "expanded": [
         [
-          11,
-          1,
-          8
-        ],
-        [
-          11,
           2,
-          8
+          8,
+          10
         ],
         [
-          16,
-          1,
-          8
-        ],
-        [
-          16,
           2,
-          8
+          8,
+          11
         ]
       ],
       "groups": [
-        "上位5頭必須 / 3連単",
-        "選別追加 / 3連単"
+        "上位5頭必須 / 3連単"
       ]
     },
     {
@@ -5106,44 +4842,37 @@
       "mode": "フォーメーション",
       "sets": [
         [
-          14
-        ],
-        [
           2
         ],
         [
-          1,
           10,
           11
+        ],
+        [
+          8
         ]
       ],
       "perTicketStake": 100,
-      "count": 3,
-      "total": 300,
+      "count": 2,
+      "total": 200,
       "ticketIds": [
-        "T-14-2-1",
-        "T-14-2-10",
-        "T-14-2-11"
+        "T-2-10-8",
+        "T-2-11-8"
       ],
       "expanded": [
         [
-          14,
           2,
-          1
+          10,
+          8
         ],
         [
-          14,
           2,
-          10
-        ],
-        [
-          14,
-          2,
-          11
+          11,
+          8
         ]
       ],
       "groups": [
-        "選別追加 / 3連単"
+        "上位5頭必須 / 3連単"
       ]
     },
     {
@@ -5155,77 +4884,39 @@
           8
         ],
         [
-          1
+          11,
+          13
         ],
         [
-          13,
-          16
+          1
         ]
       ],
       "perTicketStake": 100,
       "count": 2,
       "total": 200,
       "ticketIds": [
-        "T-8-1-13",
-        "T-8-1-16"
+        "T-8-11-1",
+        "T-8-13-1"
       ],
       "expanded": [
         [
           8,
-          1,
-          13
+          11,
+          1
         ],
         [
           8,
-          1,
-          16
+          13,
+          1
         ]
       ],
       "groups": [
+        "上位5頭必須 / 3連単",
         "選別追加 / 3連単"
       ]
     },
     {
       "id": "G40",
-      "type": "3連単",
-      "mode": "フォーメーション",
-      "sets": [
-        [
-          8
-        ],
-        [
-          13
-        ],
-        [
-          1,
-          11
-        ]
-      ],
-      "perTicketStake": 100,
-      "count": 2,
-      "total": 200,
-      "ticketIds": [
-        "T-8-13-1",
-        "T-8-13-11"
-      ],
-      "expanded": [
-        [
-          8,
-          13,
-          1
-        ],
-        [
-          8,
-          13,
-          11
-        ]
-      ],
-      "groups": [
-        "選別追加 / 3連単"
-      ]
-    },
-    {
-      "id": "G41",
       "type": "3連単",
       "mode": "通常",
       "sets": [
@@ -5257,7 +4948,7 @@
       ]
     },
     {
-      "id": "G42",
+      "id": "G41",
       "type": "3連単",
       "mode": "通常",
       "sets": [
@@ -5289,7 +4980,7 @@
       ]
     },
     {
-      "id": "G43",
+      "id": "G42",
       "type": "3連単",
       "mode": "通常",
       "sets": [
@@ -5321,7 +5012,7 @@
       ]
     },
     {
-      "id": "G44",
+      "id": "G43",
       "type": "3連単",
       "mode": "通常",
       "sets": [
@@ -5353,7 +5044,7 @@
       ]
     },
     {
-      "id": "G45",
+      "id": "G44",
       "type": "3連単",
       "mode": "通常",
       "sets": [
@@ -5385,7 +5076,7 @@
       ]
     },
     {
-      "id": "G46",
+      "id": "G45",
       "type": "3連単",
       "mode": "通常",
       "sets": [
@@ -5417,35 +5108,67 @@
       ]
     },
     {
+      "id": "G46",
+      "type": "3連単",
+      "mode": "通常",
+      "sets": [
+        [
+          1
+        ],
+        [
+          8
+        ],
+        [
+          11
+        ]
+      ],
+      "perTicketStake": 200,
+      "count": 1,
+      "total": 200,
+      "ticketIds": [
+        "T-1-8-11"
+      ],
+      "expanded": [
+        [
+          1,
+          8,
+          11
+        ]
+      ],
+      "groups": [
+        "上位5頭必須 / 3連単"
+      ]
+    },
+    {
       "id": "G47",
       "type": "3連単",
       "mode": "通常",
       "sets": [
         [
+          1
+        ],
+        [
+          11
+        ],
+        [
           8
-        ],
-        [
-          2
-        ],
-        [
-          16
         ]
       ],
-      "perTicketStake": 100,
+      "perTicketStake": 200,
       "count": 1,
-      "total": 100,
+      "total": 200,
       "ticketIds": [
-        "T-8-2-16"
+        "T-1-11-8"
       ],
       "expanded": [
         [
-          8,
-          2,
-          16
+          1,
+          11,
+          8
         ]
       ],
       "groups": [
-        "選別追加 / 3連単"
+        "上位5頭必須 / 3連単"
       ]
     },
     {
@@ -5454,30 +5177,30 @@
       "mode": "通常",
       "sets": [
         [
-          8
-        ],
-        [
           11
         ],
         [
-          13
+          1
+        ],
+        [
+          8
         ]
       ],
-      "perTicketStake": 100,
+      "perTicketStake": 200,
       "count": 1,
-      "total": 100,
+      "total": 200,
       "ticketIds": [
-        "T-8-11-13"
+        "T-11-1-8"
       ],
       "expanded": [
         [
-          8,
           11,
-          13
+          1,
+          8
         ]
       ],
       "groups": [
-        "選別追加 / 3連単"
+        "上位5頭必須 / 3連単"
       ]
     },
     {
@@ -5486,25 +5209,57 @@
       "mode": "通常",
       "sets": [
         [
-          8
+          11
         ],
         [
-          16
+          8
         ],
         [
           1
         ]
       ],
-      "perTicketStake": 100,
+      "perTicketStake": 200,
       "count": 1,
-      "total": 100,
+      "total": 200,
       "ticketIds": [
-        "T-8-16-1"
+        "T-11-8-1"
       ],
       "expanded": [
         [
+          11,
           8,
+          1
+        ]
+      ],
+      "groups": [
+        "上位5頭必須 / 3連単"
+      ]
+    },
+    {
+      "id": "G50",
+      "type": "3連単",
+      "mode": "通常",
+      "sets": [
+        [
+          16
+        ],
+        [
+          11
+        ],
+        [
+          1
+        ]
+      ],
+      "perTicketStake": 200,
+      "count": 1,
+      "total": 200,
+      "ticketIds": [
+        "T-16-11-1"
+      ],
+      "expanded": [
+        [
           16,
+          11,
           1
         ]
       ],
@@ -5513,7 +5268,103 @@
       ]
     },
     {
-      "id": "G50",
+      "id": "G51",
+      "type": "3連単",
+      "mode": "通常",
+      "sets": [
+        [
+          1
+        ],
+        [
+          8
+        ],
+        [
+          10
+        ]
+      ],
+      "perTicketStake": 100,
+      "count": 1,
+      "total": 100,
+      "ticketIds": [
+        "T-1-8-10"
+      ],
+      "expanded": [
+        [
+          1,
+          8,
+          10
+        ]
+      ],
+      "groups": [
+        "上位5頭必須 / 3連単"
+      ]
+    },
+    {
+      "id": "G52",
+      "type": "3連単",
+      "mode": "通常",
+      "sets": [
+        [
+          1
+        ],
+        [
+          10
+        ],
+        [
+          8
+        ]
+      ],
+      "perTicketStake": 100,
+      "count": 1,
+      "total": 100,
+      "ticketIds": [
+        "T-1-10-8"
+      ],
+      "expanded": [
+        [
+          1,
+          10,
+          8
+        ]
+      ],
+      "groups": [
+        "上位5頭必須 / 3連単"
+      ]
+    },
+    {
+      "id": "G53",
+      "type": "3連単",
+      "mode": "通常",
+      "sets": [
+        [
+          8
+        ],
+        [
+          1
+        ],
+        [
+          13
+        ]
+      ],
+      "perTicketStake": 100,
+      "count": 1,
+      "total": 100,
+      "ticketIds": [
+        "T-8-1-13"
+      ],
+      "expanded": [
+        [
+          8,
+          1,
+          13
+        ]
+      ],
+      "groups": [
+        "選別追加 / 3連単"
+      ]
+    },
+    {
+      "id": "G54",
       "type": "3連単",
       "mode": "通常",
       "sets": [
@@ -5545,7 +5396,7 @@
       ]
     },
     {
-      "id": "G51",
+      "id": "G55",
       "type": "3連単",
       "mode": "通常",
       "sets": [
@@ -5553,31 +5404,31 @@
           11
         ],
         [
-          8
+          2
         ],
         [
-          13
+          8
         ]
       ],
       "perTicketStake": 100,
       "count": 1,
       "total": 100,
       "ticketIds": [
-        "T-11-8-13"
+        "T-11-2-8"
       ],
       "expanded": [
         [
           11,
-          8,
-          13
+          2,
+          8
         ]
       ],
       "groups": [
-        "選別追加 / 3連単"
+        "上位5頭必須 / 3連単"
       ]
     },
     {
-      "id": "G52",
+      "id": "G56",
       "type": "3連単",
       "mode": "通常",
       "sets": [
@@ -5609,71 +5460,7 @@
       ]
     },
     {
-      "id": "G53",
-      "type": "3連単",
-      "mode": "通常",
-      "sets": [
-        [
-          14
-        ],
-        [
-          1
-        ],
-        [
-          2
-        ]
-      ],
-      "perTicketStake": 100,
-      "count": 1,
-      "total": 100,
-      "ticketIds": [
-        "T-14-1-2"
-      ],
-      "expanded": [
-        [
-          14,
-          1,
-          2
-        ]
-      ],
-      "groups": [
-        "選別追加 / 3連単"
-      ]
-    },
-    {
-      "id": "G54",
-      "type": "3連単",
-      "mode": "通常",
-      "sets": [
-        [
-          16
-        ],
-        [
-          8
-        ],
-        [
-          2
-        ]
-      ],
-      "perTicketStake": 100,
-      "count": 1,
-      "total": 100,
-      "ticketIds": [
-        "T-16-8-2"
-      ],
-      "expanded": [
-        [
-          16,
-          8,
-          2
-        ]
-      ],
-      "groups": [
-        "選別追加 / 3連単"
-      ]
-    },
-    {
-      "id": "G55",
+      "id": "G57",
       "type": "3連単",
       "mode": "通常",
       "sets": [
@@ -5703,38 +5490,6 @@
       "groups": [
         "選別追加 / 3連単"
       ]
-    },
-    {
-      "id": "G56",
-      "type": "3連単",
-      "mode": "通常",
-      "sets": [
-        [
-          16
-        ],
-        [
-          11
-        ],
-        [
-          10
-        ]
-      ],
-      "perTicketStake": 100,
-      "count": 1,
-      "total": 100,
-      "ticketIds": [
-        "T-16-11-10"
-      ],
-      "expanded": [
-        [
-          16,
-          11,
-          10
-        ]
-      ],
-      "groups": [
-        "選別追加 / 3連単"
-      ]
     }
   ],
   "omissions": [
@@ -5749,9 +5504,9 @@
         "マスカレードボール",
         "ロブチェン"
       ],
-      "odds": 51.8,
+      "odds": 51.3,
       "pop": 13,
-      "missProbability": 0.01587874853743773,
+      "missProbability": 0.0158301759862964,
       "coveredPermutations": 0,
       "additionalStandaloneStakeAtFixedBudget": 1400
     },
@@ -5766,28 +5521,11 @@
         "レガレイラ",
         "ロブチェン"
       ],
-      "odds": 34.7,
+      "odds": 34.8,
       "pop": 8,
-      "missProbability": 0.015416313367056688,
+      "missProbability": 0.015368875136597515,
       "coveredPermutations": 0,
       "additionalStandaloneStakeAtFixedBudget": 2000
-    },
-    {
-      "numbers": [
-        1,
-        11,
-        16
-      ],
-      "names": [
-        "クロワデュノール",
-        "レガレイラ",
-        "ゴリアット"
-      ],
-      "odds": 69.9,
-      "pop": 22,
-      "missProbability": 0.014754069126401861,
-      "coveredPermutations": 0,
-      "additionalStandaloneStakeAtFixedBudget": 1000
     },
     {
       "numbers": [
@@ -5800,9 +5538,9 @@
         "マスカレードボール",
         "ロブチェン"
       ],
-      "odds": 41.1,
+      "odds": 40.8,
       "pop": 10,
-      "missProbability": 0.013590867814555846,
+      "missProbability": 0.013548549964786162,
       "coveredPermutations": 0,
       "additionalStandaloneStakeAtFixedBudget": 1700
     },
@@ -5817,9 +5555,9 @@
         "マスカレードボール",
         "ゴリアット"
       ],
-      "odds": 64.8,
+      "odds": 63.6,
       "pop": 20,
-      "missProbability": 0.013155262424848511,
+      "missProbability": 0.013286128481505781,
       "coveredPermutations": 0,
       "additionalStandaloneStakeAtFixedBudget": 1100
     },
@@ -5834,9 +5572,9 @@
         "レガレイラ",
         "ゴリアット"
       ],
-      "odds": 59.6,
+      "odds": 59.2,
       "pop": 16,
-      "missProbability": 0.013120899537911136,
+      "missProbability": 0.01325126817399873,
       "coveredPermutations": 0,
       "additionalStandaloneStakeAtFixedBudget": 1200
     },
@@ -5851,9 +5589,9 @@
         "マスカレードボール",
         "ゴリアット"
       ],
-      "odds": 66.9,
+      "odds": 66.0,
       "pop": 21,
-      "missProbability": 0.011452427917159787,
+      "missProbability": 0.011565780527977586,
       "coveredPermutations": 0,
       "additionalStandaloneStakeAtFixedBudget": 1100
     },
@@ -5868,10 +5606,27 @@
         "レガレイラ",
         "ロブチェン"
       ],
-      "odds": 73.4,
+      "odds": 73.0,
       "pop": 23,
-      "missProbability": 0.010779608634651465,
+      "missProbability": 0.010745314550386307,
       "coveredPermutations": 0,
+      "additionalStandaloneStakeAtFixedBudget": 1000
+    },
+    {
+      "numbers": [
+        1,
+        11,
+        16
+      ],
+      "names": [
+        "クロワデュノール",
+        "レガレイラ",
+        "ゴリアット"
+      ],
+      "odds": 69.6,
+      "pop": 22,
+      "missProbability": 0.010524360567293512,
+      "coveredPermutations": 2,
       "additionalStandaloneStakeAtFixedBudget": 1000
     },
     {
@@ -5885,9 +5640,9 @@
         "メイショウタバル",
         "ロブチェン"
       ],
-      "odds": 83.2,
+      "odds": 83.4,
       "pop": 26,
-      "missProbability": 0.008548713864128695,
+      "missProbability": 0.00852138904650963,
       "coveredPermutations": 0,
       "additionalStandaloneStakeAtFixedBudget": 900
     },
@@ -5902,28 +5657,28 @@
         "マスカレードボール",
         "バステール"
       ],
-      "odds": 75.9,
+      "odds": 75.1,
       "pop": 25,
-      "missProbability": 0.008354171116467501,
+      "missProbability": 0.008361876617009713,
       "coveredPermutations": 0,
       "additionalStandaloneStakeAtFixedBudget": 900
     },
     {
       "numbers": [
-        1,
-        2,
-        14
+        10,
+        11,
+        16
       ],
       "names": [
-        "クロワデュノール",
-        "ダノンデサイル",
-        "ジュウリョクピエロ"
+        "マスカレードボール",
+        "レガレイラ",
+        "ゴリアット"
       ],
-      "odds": 94.1,
-      "pop": 28,
-      "missProbability": 0.008121697213364577,
-      "coveredPermutations": 2,
-      "additionalStandaloneStakeAtFixedBudget": 800
+      "odds": 99.2,
+      "pop": 30,
+      "missProbability": 0.007751245745231753,
+      "coveredPermutations": 1,
+      "additionalStandaloneStakeAtFixedBudget": 700
     },
     {
       "numbers": [
@@ -5936,9 +5691,9 @@
         "マスカレードボール",
         "バステール"
       ],
-      "odds": 61.0,
+      "odds": 60.3,
       "pop": 17,
-      "missProbability": 0.007410279625907405,
+      "missProbability": 0.007416741666597755,
       "coveredPermutations": 0,
       "additionalStandaloneStakeAtFixedBudget": 1200
     },
@@ -5953,27 +5708,10 @@
         "ロブチェン",
         "ゴリアット"
       ],
-      "odds": 121.2,
-      "pop": 36,
-      "missProbability": 0.007267812922383861,
-      "coveredPermutations": 0,
-      "additionalStandaloneStakeAtFixedBudget": 600
-    },
-    {
-      "numbers": [
-        2,
-        11,
-        14
-      ],
-      "names": [
-        "ダノンデサイル",
-        "レガレイラ",
-        "ジュウリョクピエロ"
-      ],
-      "odds": 120.9,
+      "odds": 120.0,
       "pop": 35,
-      "missProbability": 0.006811365513938338,
-      "coveredPermutations": 1,
+      "missProbability": 0.007284287604045316,
+      "coveredPermutations": 0,
       "additionalStandaloneStakeAtFixedBudget": 600
     },
     {
@@ -5987,27 +5725,10 @@
         "ロブチェン",
         "ゴリアット"
       ],
-      "odds": 101.0,
+      "odds": 100.0,
       "pop": 32,
-      "missProbability": 0.006330383951282112,
+      "missProbability": 0.006344476828810789,
       "coveredPermutations": 0,
-      "additionalStandaloneStakeAtFixedBudget": 700
-    },
-    {
-      "numbers": [
-        10,
-        11,
-        16
-      ],
-      "names": [
-        "マスカレードボール",
-        "レガレイラ",
-        "ゴリアット"
-      ],
-      "odds": 100.4,
-      "pop": 31,
-      "missProbability": 0.006274793950358402,
-      "coveredPermutations": 2,
       "additionalStandaloneStakeAtFixedBudget": 700
     },
     {
@@ -6021,27 +5742,10 @@
         "マスカレードボール",
         "ロブチェン"
       ],
-      "odds": 156.0,
-      "pop": 46,
-      "missProbability": 0.006220836761008727,
+      "odds": 155.6,
+      "pop": 44,
+      "missProbability": 0.006200444760141291,
       "coveredPermutations": 0,
-      "additionalStandaloneStakeAtFixedBudget": 500
-    },
-    {
-      "numbers": [
-        2,
-        10,
-        14
-      ],
-      "names": [
-        "ダノンデサイル",
-        "マスカレードボール",
-        "ジュウリョクピエロ"
-      ],
-      "odds": 155.7,
-      "pop": 42,
-      "missProbability": 0.00588837389660588,
-      "coveredPermutations": 1,
       "additionalStandaloneStakeAtFixedBudget": 500
     },
     {
@@ -6055,9 +5759,9 @@
         "レガレイラ",
         "バステール"
       ],
-      "odds": 103.4,
+      "odds": 102.7,
       "pop": 34,
-      "missProbability": 0.005836543909556468,
+      "missProbability": 0.005841222900691081,
       "coveredPermutations": 0,
       "additionalStandaloneStakeAtFixedBudget": 700
     },
@@ -6072,9 +5776,9 @@
         "メイショウタバル",
         "ロブチェン"
       ],
-      "odds": 102.2,
+      "odds": 102.4,
       "pop": 33,
-      "missProbability": 0.005562608710783153,
+      "missProbability": 0.005545690404987593,
       "coveredPermutations": 3,
       "additionalStandaloneStakeAtFixedBudget": 700
     },
@@ -6089,9 +5793,9 @@
         "メイショウタバル",
         "バステール"
       ],
-      "odds": 204.5,
+      "odds": 204.2,
       "pop": 58,
-      "missProbability": 0.005253363664310697,
+      "missProbability": 0.00525785292461769,
       "coveredPermutations": 0,
       "additionalStandaloneStakeAtFixedBudget": 400
     },
@@ -6106,9 +5810,9 @@
         "ロブチェン",
         "ゴリアット"
       ],
-      "odds": 153.4,
-      "pop": 41,
-      "missProbability": 0.005005729393724702,
+      "odds": 153.6,
+      "pop": 42,
+      "missProbability": 0.0050165302643359454,
       "coveredPermutations": 0,
       "additionalStandaloneStakeAtFixedBudget": 500
     },
@@ -6123,9 +5827,9 @@
         "ダノンデサイル",
         "コスモキュランダ"
       ],
-      "odds": 99.5,
-      "pop": 30,
-      "missProbability": 0.004940830435207481,
+      "odds": 99.7,
+      "pop": 31,
+      "missProbability": 0.004922405422627723,
       "coveredPermutations": 0,
       "additionalStandaloneStakeAtFixedBudget": 700
     },
@@ -6140,9 +5844,9 @@
         "ダノンデサイル",
         "ファミリータイム"
       ],
-      "odds": 172.9,
+      "odds": 174.9,
       "pop": 52,
-      "missProbability": 0.004628174599090237,
+      "missProbability": 0.004590814997364314,
       "coveredPermutations": 0,
       "additionalStandaloneStakeAtFixedBudget": 400
     },
@@ -6157,28 +5861,79 @@
         "ロブチェン",
         "バステール"
       ],
-      "odds": 128.2,
+      "odds": 126.7,
       "pop": 37,
-      "missProbability": 0.004617253956182288,
+      "missProbability": 0.004586348172887075,
       "coveredPermutations": 0,
       "additionalStandaloneStakeAtFixedBudget": 600
+    },
+    {
+      "numbers": [
+        2,
+        8,
+        15
+      ],
+      "names": [
+        "ダノンデサイル",
+        "メイショウタバル",
+        "バステール"
+      ],
+      "odds": 155.7,
+      "pop": 45,
+      "missProbability": 0.004521898750132273,
+      "coveredPermutations": 0,
+      "additionalStandaloneStakeAtFixedBudget": 500
+    },
+    {
+      "numbers": [
+        10,
+        13,
+        16
+      ],
+      "names": [
+        "マスカレードボール",
+        "ロブチェン",
+        "ゴリアット"
+      ],
+      "odds": 178.1,
+      "pop": 54,
+      "missProbability": 0.004453078392636679,
+      "coveredPermutations": 0,
+      "additionalStandaloneStakeAtFixedBudget": 400
+    },
+    {
+      "numbers": [
+        1,
+        2,
+        12
+      ],
+      "names": [
+        "クロワデュノール",
+        "ダノンデサイル",
+        "ヘデントール"
+      ],
+      "odds": 211.0,
+      "pop": 60,
+      "missProbability": 0.004128725235957675,
+      "coveredPermutations": 0,
+      "additionalStandaloneStakeAtFixedBudget": 400
     }
   ],
   "sources": [
     {
       "name": "JRA 出馬表・単勝人気",
       "url": "https://www.jra.go.jp/JRADB/accessD.html?CNAME=pw01dde0106202605081120261227%2FD3",
-      "updated": "2026-12-27 09:16 JST"
+      "updated": "2026-12-27 10:07 JST"
     },
     {
       "name": "スポーツナビ 3連複 全560通り",
       "url": "https://sports.yahoo.co.jp/keiba/race/odds/sf/2606050811",
-      "updated": "2026-12-27 09:11 JST"
+      "updated": "2026-12-27 09:42 JST"
     },
     {
       "name": "スポーツナビ 3連単 人気上位400通り",
       "url": "https://sports.yahoo.co.jp/keiba/race/odds/st/2606050811?ninki=1",
-      "updated": "2026-12-27 09:11 JST"
+      "updated": "2026-12-27 09:39 JST"
     },
     {
       "name": "JRA 即PAT スマートフォン版 操作マニュアル",
@@ -6190,15 +5945,18 @@
     }
   ],
   "validation": {
-    "totalTicketCount": 108,
-    "totalBatchCount": 56,
+    "totalTicketCount": 101,
+    "totalBatchCount": 57,
     "totalStake": 45000,
     "batchExpansionMatches": true,
     "normalOutcomes": 3360,
-    "hitOutcomes": 322,
+    "excludedHorseTickets": 0,
+    "previousExcludedTickets": 13,
+    "previousExcludedStake": 2700,
+    "hitOutcomes": 300,
     "belowTargetHitOutcomes": 0,
     "belowTargetHitOutcomes5": 0,
-    "belowTargetHitOutcomes10": 100
+    "belowTargetHitOutcomes10": 98
   },
   "model": {
     "method": "Plackett–Luce各展開の混合",
@@ -6209,15 +5967,15 @@
       0.5,
       0.25
     ],
-    "notes": "独自評価はプレレーティング60％、直近芝レーティング中央値40％を基礎に調整。未校正。最適化は固定券種予算・必須16組・オッズ5%ストレス・原則1点裁量追加1000円以内（最低保証に必要な場合は例外）。重み付き目的0.65×的中率+0.35×期待回収率。3連単人気上位400点のみ候補。100円単位。"
+    "notes": "独自評価はプレレーティング60％、直近芝レーティング中央値40％を基礎に調整。未校正。最適化は⑭を含む買い目なし・固定券種予算・必須16組・オッズ5%ストレス・原則1点裁量追加1000円以内（最低保証に必要な場合は例外）。重み付き目的0.65×的中率+0.35×期待回収率。3連単人気上位400点のみ候補。100円単位。"
   },
   "ipat": {
     "instruction": "手動転記専用。合算前のBOX・追加を二重入力しない。まとめ入力と個別全明細のどちらか片方のみ使う。受付明細で照合するまで購入済みにしない。",
     "batchTypes": {
-      "BOX": 6,
-      "2頭軸流し": 12,
-      "通常": 32,
-      "フォーメーション": 6
+      "BOX": 7,
+      "2頭軸流し": 9,
+      "通常": 37,
+      "フォーメーション": 4
     }
   }
 }
