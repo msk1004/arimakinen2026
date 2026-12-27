@@ -1,546 +1,146 @@
 [
   {
-    "number": 1,
-    "frame": 1,
-    "frameColor": "白",
+    "no": 1,
     "name": "クロワデュノール",
     "jockey": "C.デムーロ",
-    "sexAge": "牡4",
-    "weightKg": 58,
-    "userGrade": "A+",
-    "userSelected": true,
-    "priority": true,
-    "preferredJockey": true,
-    "outsideCandidate": false,
-    "winOdds": 4.3,
-    "winPopularity": 1,
-    "preRating": 122,
-    "probability": {
-      "mixed": {
-        "win": 0.18672814199495208,
-        "top2": 0.35614740248479365,
-        "top3": 0.5069057318488845
-      },
-      "market": {
-        "win": 0.1844964181533772,
-        "top2": 0.35112370735228843,
-        "top3": 0.4990327168761373
-      },
-      "independent": {
-        "win": 0.18354051491847284,
-        "top2": 0.3523167953528926,
-        "top3": 0.5044384839761906
-      }
-    }
+    "frame": 1,
+    "odds": 4.3,
+    "pop": 1,
+    "rating": "A+"
   },
   {
-    "number": 2,
-    "frame": 1,
-    "frameColor": "白",
+    "no": 2,
     "name": "ダノンデサイル",
     "jockey": "戸崎圭太",
-    "sexAge": "牡5",
-    "weightKg": 58,
-    "userGrade": "S",
-    "userSelected": true,
-    "priority": true,
-    "preferredJockey": false,
-    "outsideCandidate": false,
-    "winOdds": 5.2,
-    "winPopularity": 2,
-    "preRating": 124,
-    "probability": {
-      "mixed": {
-        "win": 0.16689133545819912,
-        "top2": 0.32307820842135804,
-        "top3": 0.46672267850653537
-      },
-      "market": {
-        "win": 0.1525643457806773,
-        "top2": 0.29740162174538043,
-        "top3": 0.4329290228635141
-      },
-      "independent": {
-        "win": 0.18901200470038332,
-        "top2": 0.36089626912903033,
-        "top3": 0.5141114882548274
-      }
-    }
+    "frame": 1,
+    "odds": 5.2,
+    "pop": 2,
+    "rating": "S"
   },
   {
-    "number": 3,
-    "frame": 2,
-    "frameColor": "黒",
+    "no": 3,
     "name": "エコロディノス",
     "jockey": "田口貫太",
-    "sexAge": "牡4",
-    "weightKg": 58,
-    "userGrade": null,
-    "userSelected": false,
-    "priority": false,
-    "preferredJockey": false,
-    "outsideCandidate": false,
-    "winOdds": 75.4,
-    "winPopularity": 13,
-    "preRating": 114,
-    "probability": {
-      "mixed": {
-        "win": 0.010047012629350307,
-        "top2": 0.021380899502963773,
-        "top3": 0.03433174202111611
-      },
-      "market": {
-        "win": 0.010521679019357057,
-        "top2": 0.02229279788976241,
-        "top3": 0.03561191901671808
-      },
-      "independent": {
-        "win": 0.009198136491103664,
-        "top2": 0.019750318520615012,
-        "top3": 0.032048573554431664
-      }
-    }
+    "frame": 2,
+    "odds": 75.8,
+    "pop": 13,
+    "rating": null
   },
   {
-    "number": 4,
-    "frame": 2,
-    "frameColor": "黒",
+    "no": 4,
     "name": "アドマイヤテラ",
     "jockey": "岩田康誠",
-    "sexAge": "牡5",
-    "weightKg": 58,
-    "userGrade": "B−",
-    "userSelected": true,
-    "priority": false,
-    "preferredJockey": false,
-    "outsideCandidate": false,
-    "winOdds": 68.8,
-    "winPopularity": 12,
-    "preRating": 115,
-    "probability": {
-      "mixed": {
-        "win": 0.013801155769569282,
-        "top2": 0.029315304622209656,
-        "top3": 0.046972825634098936
-      },
-      "market": {
-        "win": 0.011531026134586075,
-        "top2": 0.024419451388997433,
-        "top3": 0.03898776140287026
-      },
-      "independent": {
-        "win": 0.01869524755716484,
-        "top2": 0.03997865665631202,
-        "top3": 0.06454423106960358
-      }
-    }
+    "frame": 2,
+    "odds": 68.7,
+    "pop": 12,
+    "rating": "B−"
   },
   {
-    "number": 5,
-    "frame": 3,
-    "frameColor": "赤",
+    "no": 5,
     "name": "ファミリータイム",
     "jockey": "菅原明良",
-    "sexAge": "牡5",
-    "weightKg": 58,
-    "userGrade": null,
-    "userSelected": false,
-    "priority": false,
-    "preferredJockey": false,
-    "outsideCandidate": false,
-    "winOdds": 31.0,
-    "winPopularity": 10,
-    "preRating": 110,
-    "probability": {
-      "mixed": {
-        "win": 0.016263662065655538,
-        "top2": 0.03450693832845296,
-        "top3": 0.05522018141199997
-      },
-      "market": {
-        "win": 0.025591438647081355,
-        "top2": 0.053821843287259724,
-        "top3": 0.08526251661630319
-      },
-      "independent": {
-        "win": 0.00682029102945511,
-        "top2": 0.014667060882494013,
-        "top3": 0.02384137399634391
-      }
-    }
+    "frame": 3,
+    "odds": 31.2,
+    "pop": 10,
+    "rating": null
   },
   {
-    "number": 6,
-    "frame": 3,
-    "frameColor": "赤",
+    "no": 6,
     "name": "ヴェルテンベルク",
     "jockey": "横山典弘",
-    "sexAge": "牡6",
-    "weightKg": 58,
-    "userGrade": null,
-    "userSelected": false,
-    "priority": false,
-    "preferredJockey": false,
-    "outsideCandidate": true,
-    "winOdds": 84.0,
-    "winPopularity": 16,
-    "preRating": 116,
-    "probability": {
-      "mixed": {
-        "win": 0.009305069978497022,
-        "top2": 0.019808476176045597,
-        "top3": 0.03181889107864455
-      },
-      "market": {
-        "win": 0.009444459500708595,
-        "top2": 0.020020819983186555,
-        "top3": 0.03200120545275484
-      },
-      "independent": {
-        "win": 0.008782084505535253,
-        "top2": 0.01887742638059697,
-        "top3": 0.03066093518547985
-      }
-    }
+    "frame": 3,
+    "odds": 84.0,
+    "pop": 16,
+    "rating": null
   },
   {
-    "number": 7,
-    "frame": 4,
-    "frameColor": "青",
+    "no": 7,
     "name": "コスモキュランダ",
     "jockey": "丹内祐次",
-    "sexAge": "牡5",
-    "weightKg": 58,
-    "userGrade": "B−",
-    "userSelected": true,
-    "priority": false,
-    "preferredJockey": false,
-    "outsideCandidate": false,
-    "winOdds": 47.7,
-    "winPopularity": 11,
-    "preRating": 118,
-    "probability": {
-      "mixed": {
-        "win": 0.017353314897590757,
-        "top2": 0.0367966060219932,
-        "top3": 0.05884366992393679
-      },
-      "market": {
-        "win": 0.01663175257986419,
-        "top2": 0.03513407188232775,
-        "top3": 0.05593783044901076
-      },
-      "independent": {
-        "win": 0.01872972847087674,
-        "top2": 0.0400065681420043,
-        "top3": 0.06452569103464859
-      }
-    }
+    "frame": 4,
+    "odds": 48.0,
+    "pop": 11,
+    "rating": "B−"
   },
   {
-    "number": 8,
-    "frame": 4,
-    "frameColor": "青",
+    "no": 8,
     "name": "メイショウタバル",
     "jockey": "武豊",
-    "sexAge": "牡5",
-    "weightKg": 58,
-    "userGrade": "A",
-    "userSelected": true,
-    "priority": false,
-    "preferredJockey": true,
-    "outsideCandidate": false,
-    "winOdds": 8.4,
-    "winPopularity": 5,
-    "preRating": 123,
-    "probability": {
-      "mixed": {
-        "win": 0.08271768216869556,
-        "top2": 0.16913351636914542,
-        "top3": 0.2594517394596455
-      },
-      "market": {
-        "win": 0.09444459500708596,
-        "top2": 0.19125861543048178,
-        "top3": 0.2902717366145312
-      },
-      "independent": {
-        "win": 0.06718345680955826,
-        "top2": 0.13885526836086876,
-        "top3": 0.21553556654883035
-      }
-    }
+    "frame": 4,
+    "odds": 8.4,
+    "pop": 5,
+    "rating": "A"
   },
   {
-    "number": 9,
-    "frame": 5,
-    "frameColor": "黄",
+    "no": 9,
     "name": "スティンガーグラス",
     "jockey": "T.マーカンド",
-    "sexAge": "牡5",
-    "weightKg": 58,
-    "userGrade": null,
-    "userSelected": false,
-    "priority": false,
-    "preferredJockey": false,
-    "outsideCandidate": false,
-    "winOdds": 77.5,
-    "winPopularity": 14,
-    "preRating": 113,
-    "probability": {
-      "mixed": {
-        "win": 0.008567337687234854,
-        "top2": 0.018245040290876806,
-        "top3": 0.029320312468243598
-      },
-      "market": {
-        "win": 0.01023657545883254,
-        "top2": 0.021691715002426185,
-        "top3": 0.03465707483633235
-      },
-      "independent": {
-        "win": 0.005901130031348898,
-        "top2": 0.012703169636432931,
-        "top3": 0.020668392637618885
-      }
-    }
+    "frame": 5,
+    "odds": 77.9,
+    "pop": 14,
+    "rating": null
   },
   {
-    "number": 10,
-    "frame": 5,
-    "frameColor": "黄",
+    "no": 10,
     "name": "マスカレードボール",
     "jockey": "C.ルメール",
-    "sexAge": "牡4",
-    "weightKg": 58,
-    "userGrade": "A+",
-    "userSelected": true,
-    "priority": false,
-    "preferredJockey": false,
-    "outsideCandidate": false,
-    "winOdds": 7.1,
-    "winPopularity": 4,
-    "preRating": 123,
-    "probability": {
-      "mixed": {
-        "win": 0.1230835875082557,
-        "top2": 0.24588790394171478,
-        "top3": 0.36735045926053655
-      },
-      "market": {
-        "win": 0.11173726733232701,
-        "top2": 0.2238756288103827,
-        "top3": 0.3357370035828787
-      },
-      "independent": {
-        "win": 0.1402478989023213,
-        "top2": 0.2792570899867151,
-        "top3": 0.4150019892253762
-      }
-    }
+    "frame": 5,
+    "odds": 7.0,
+    "pop": 4,
+    "rating": "A+"
   },
   {
-    "number": 11,
-    "frame": 6,
-    "frameColor": "緑",
+    "no": 11,
     "name": "レガレイラ",
     "jockey": "岩田望来",
-    "sexAge": "牝5",
-    "weightKg": 56,
-    "userGrade": "A+",
-    "userSelected": true,
-    "priority": true,
-    "preferredJockey": false,
-    "outsideCandidate": false,
-    "winOdds": 6.2,
-    "winPopularity": 3,
-    "preRating": 114,
-    "probability": {
-      "mixed": {
-        "win": 0.13744993004876066,
-        "top2": 0.27190948260479575,
-        "top3": 0.4018627301912594
-      },
-      "market": {
-        "win": 0.12795719323540675,
-        "top2": 0.2536943238726761,
-        "top3": 0.37606900660400155
-      },
-      "independent": {
-        "win": 0.14926205879098348,
-        "top2": 0.2953173621454973,
-        "top3": 0.4355879126919275
-      }
-    }
+    "frame": 6,
+    "odds": 6.2,
+    "pop": 3,
+    "rating": "A+"
   },
   {
-    "number": 12,
-    "frame": 6,
-    "frameColor": "緑",
+    "no": 12,
     "name": "ヘデントール",
     "jockey": "A.プーシャン",
-    "sexAge": "牡5",
-    "weightKg": 58,
-    "userGrade": null,
-    "userSelected": false,
-    "priority": false,
-    "preferredJockey": false,
-    "outsideCandidate": true,
-    "winOdds": 79.4,
-    "winPopularity": 15,
-    "preRating": 114,
-    "probability": {
-      "mixed": {
-        "win": 0.014293136508267981,
-        "top2": 0.030352224135976765,
-        "top3": 0.04861955114972216
-      },
-      "market": {
-        "win": 0.009991619622915893,
-        "top2": 0.021175141512180758,
-        "top3": 0.03383623580263066
-      },
-      "independent": {
-        "win": 0.027188863659016065,
-        "top2": 0.05786150817788294,
-        "top3": 0.09288419857483957
-      }
-    }
+    "frame": 6,
+    "odds": 78.3,
+    "pop": 15,
+    "rating": null
   },
   {
-    "number": 13,
-    "frame": 7,
-    "frameColor": "橙",
+    "no": 13,
     "name": "ロブチェン",
     "jockey": "松山弘平",
-    "sexAge": "牡3",
-    "weightKg": 56,
-    "userGrade": "A",
-    "userSelected": true,
-    "priority": false,
-    "preferredJockey": true,
-    "outsideCandidate": false,
-    "winOdds": 9.4,
-    "winPopularity": 6,
-    "preRating": 119,
-    "probability": {
-      "mixed": {
-        "win": 0.07255349345290081,
-        "top2": 0.14946016925019184,
-        "top3": 0.2312222454704655
-      },
-      "market": {
-        "win": 0.08439729766590659,
-        "top2": 0.17193467175186902,
-        "top3": 0.2627071464021863
-      },
-      "independent": {
-        "win": 0.052204812134501,
-        "top2": 0.10972375164122798,
-        "top3": 0.17365468574578186
-      }
-    }
+    "frame": 7,
+    "odds": 9.3,
+    "pop": 6,
+    "rating": "A"
   },
   {
-    "number": 14,
-    "frame": 7,
-    "frameColor": "橙",
+    "no": 14,
     "name": "ジュウリョクピエロ",
     "jockey": "今村聖奈",
-    "sexAge": "牝3",
-    "weightKg": 54,
-    "userGrade": null,
-    "userSelected": false,
-    "priority": false,
-    "preferredJockey": false,
-    "outsideCandidate": false,
-    "winOdds": 16.6,
-    "winPopularity": 8,
-    "preRating": 112,
-    "probability": {
-      "mixed": {
-        "win": 0.038344934350721865,
-        "top2": 0.0804477952388224,
-        "top3": 0.1270969978277736
-      },
-      "market": {
-        "win": 0.047791240846959154,
-        "top2": 0.09936720284905418,
-        "top3": 0.15538423912012053
-      },
-      "independent": {
-        "win": 0.024557366400312107,
-        "top2": 0.05235722196144488,
-        "top3": 0.08423876146450303
-      }
-    }
+    "frame": 7,
+    "odds": 16.6,
+    "pop": 8,
+    "rating": null
   },
   {
-    "number": 15,
-    "frame": 8,
-    "frameColor": "桃",
+    "no": 15,
     "name": "バステール",
     "jockey": "川田将雅",
-    "sexAge": "牡3",
-    "weightKg": 56,
-    "userGrade": "B+",
-    "userSelected": true,
-    "priority": true,
-    "preferredJockey": false,
-    "outsideCandidate": false,
-    "winOdds": 19.5,
-    "winPopularity": 9,
-    "preRating": 117,
-    "probability": {
-      "mixed": {
-        "win": 0.04062624640781356,
-        "top2": 0.08511314761975436,
-        "top3": 0.13425002442788367
-      },
-      "market": {
-        "win": 0.040683825541513945,
-        "top2": 0.08490606424492282,
-        "top3": 0.13333513073964254
-      },
-      "independent": {
-        "win": 0.039932528526970816,
-        "top2": 0.08433027684622052,
-        "top3": 0.1341566079473559
-      }
-    }
+    "frame": 8,
+    "odds": 19.4,
+    "pop": 9,
+    "rating": "B+"
   },
   {
-    "number": 16,
-    "frame": 8,
-    "frameColor": "桃",
+    "no": 16,
     "name": "ゴリアット",
     "jockey": "C.スミヨン",
-    "sexAge": "せん6",
-    "weightKg": 58,
-    "userGrade": "B+",
-    "userSelected": true,
-    "priority": false,
-    "preferredJockey": false,
-    "outsideCandidate": false,
-    "winOdds": 12.8,
-    "winPopularity": 7,
-    "preRating": 121,
-    "probability": {
-      "mixed": {
-        "win": 0.06197395907353487,
-        "top2": 0.12841688499090506,
-        "top3": 0.20001021931925367
-      },
-      "market": {
-        "win": 0.06197926547340016,
-        "top2": 0.1278823229968033,
-        "top3": 0.1982394536203671
-      },
-      "independent": {
-        "win": 0.05874387707199633,
-        "top2": 0.12310125617976439,
-        "top3": 0.19410110809224115
-      }
-    }
+    "frame": 8,
+    "odds": 12.8,
+    "pop": 7,
+    "rating": "B+"
   }
 ]

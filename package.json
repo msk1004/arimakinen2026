@@ -1,7 +1,7 @@
 {
   "name": "arima2026",
   "private": true,
-  "description": "有馬記念2026 馬券戦略 比較シミュレーター（静的サイト・購入機能なし）",
+  "description": "有馬記念2026 45,000円 購入チェック（静的サイト・購入機能なし）",
   "scripts": {
     "test": "node tests/run_tests.js",
     "verify": "python -X utf8 verify.py",
